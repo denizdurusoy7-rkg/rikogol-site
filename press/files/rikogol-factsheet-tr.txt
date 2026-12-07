@@ -25,7 +25,7 @@ Rikogol, arkadaşlarla online oynanan bir arcade futbol oyunu. İki tuş yeterli
 
 Maçlar küçük sahadaki bire bir düellolardan dolu stadyumlardaki 11v11 derbilere kadar uzanıyor; tek maçta 24 kişiye kadar yer var. Oyunun kendine has dokunuşu teknik direktör: her takımdan bir oyuncu sahadan çıkıp maç içinde dizilişi değiştirebiliyor, takımını yalnızca kendi tarafının gördüğü ping ve oklarla yönlendirebiliyor.
 
-1.0 sürümüyle gelen Kariyer çevrimdışı bir mod: 8'er kulüplü 4 lig var ve en alttan başlanıyor; her maç kendi kadroyla oynanan gerçek bir 5v5 Rikogol maçı ve her maç için kenardan yönetmek, bizzat oynamak ya da hızlı sonuç almak arasında seçim yapılıyor. Teknik direktör artık oyunculara maç oynanırken gerçek zamanlı talimatlar veriyor ve takımın taktiklerini Taktik Tahtası'ndan belirliyor; botlar 56 ülkeden, klasik numaralarıyla kendi pozisyonlarında oynayan isimli 286 oyuncu; isteğe bağlı oyuncu yapıları Hız, Çeviklik, Şut ve Güç değerlerini belirliyor; Teknik Direktör Ligi de 3 Steam liderlik tablosuyla geliyor.
+1.0 sürümüyle gelen Kariyer çevrimdışı bir mod: 8'er kulüplü 4 lig var ve en alttan başlanıyor; her maç kendi kadroyla oynanan gerçek bir 5v5 Rikogol maçı ve her maç için kenardan yönetmek, bizzat oynamak ya da hızlı sonuç almak arasında seçim yapılıyor. Teknik direktör artık oyunculara maç oynanırken gerçek zamanlı talimatlar veriyor ve takımın taktiklerini Taktik Tahtası'ndan belirliyor; botlar 56 ülkeden, klasik numaralarıyla kendi pozisyonlarında oynayan isimli 286 oyuncu; isteğe bağlı oyuncu yapıları Hız, Çeviklik, Şut ve Güç değerlerini belirliyor; bir de Teknik Direktör Ligi ve 3 Steam liderlik tablosu var: lig için Tüm zamanlar ve Bu hafta, online maçlar için Çevrimiçi TD Puanı.
 
 Arkadaşlar doğrudan Steam arkadaş listesinden katılıyor; maçlar Steam Relay üzerinden, port açmaya ve ekstra hesaba gerek kalmadan oynanıyor. Lobi dolmadığında Antrenman › Botlara Karşı modunda Kolay, Orta ya da Zor botlarla, çevrimdışıyken bile gerçek bir maç oynanabiliyor.
 
@@ -36,7 +36,7 @@ Arkadaşlar doğrudan Steam arkadaş listesinden katılıyor; maçlar Steam Rela
 - Kariyer: 8'er kulüplü 4 lig, kupa, transferler ve hesap soran yönetimle çevrimdışı mod
 - Teknik direktör: gerçek zamanlı talimatlar, Taktik Tahtası, yalnızca kendi takımının gördüğü ping ve oklar
 - 56 ülkeden isimli 286 oyuncu; her birinin 7 özelliği ve klasik bir numarası var
-- İsteğe bağlı oyuncu yapıları ve 3 Steam liderlik tablosuyla Teknik Direktör Ligi
+- İsteğe bağlı oyuncu yapıları, Teknik Direktör Ligi ve 3 Steam liderlik tablosu
 - Üç seviyede botlar: Antrenman'da çevrimdışı, online odalarda boş koltukları doldurmak için
 - Steam daveti, maç tarayıcısı, lobi ve maç içi sohbet; altyapıda Steam Relay
 - Beş atmosfer, dört stadyum ve kadrolar büyüdükçe dolan tribünler

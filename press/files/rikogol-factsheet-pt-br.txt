@@ -25,7 +25,7 @@ O Rikogol é um jogo de futebol arcade para jogar online com os amigos. São só
 
 As partidas vão de duelos um contra um numa quadra minúscula a clássicos 11v11 num estádio lotado, com até 24 pessoas por partida. O toque único do jogo é o técnico: um jogador de cada time pode sair de campo, trocar o esquema tático no meio da partida e orientar o time com pings e setas que só o próprio time enxerga.
 
-A versão 1.0 traz a Carreira, um modo offline: 4 divisões de 8 clubes, começando lá embaixo, em que cada partida é uma partida de verdade de Rikogol, em 5v5, com o próprio elenco, para comandar da beira do campo, jogar pessoalmente ou ir direto ao resultado rápido. O técnico agora dá ordens em tempo real a cada jogador e define as táticas do time na Prancheta Tática; os bots são 286 jogadores com nome próprio, de 56 países, cada um na sua posição e com o seu número clássico; os atributos opcionais do jogador definem Velocidade, Agilidade, Chute e Força; e a Liga dos Técnicos vem com 3 classificações da Steam.
+A versão 1.0 traz a Carreira, um modo offline com 4 divisões de 8 clubes em que se começa lá embaixo. Cada partida é uma partida de verdade de Rikogol, em 5v5, com o próprio elenco, para comandar da beira do campo, jogar pessoalmente ou ir direto ao resultado rápido. O técnico agora dá ordens em tempo real a cada jogador e define as táticas do time na Prancheta Tática; os bots são 286 jogadores com nome próprio, de 56 países, cada um na sua posição e com o seu número clássico; os atributos opcionais do jogador definem Velocidade, Agilidade, Chute e Força; e há ainda a Liga dos Técnicos e 3 rankings da Steam: Geral e Esta semana, da Liga, e o Índice de técnico online, das partidas online.
 
 Os amigos entram direto pela lista de amigos da Steam, e as partidas rodam pelo Steam Relay, sem abrir portas nem criar conta extra. Se a sala não encher, Treino › Contra Bots oferece uma partida de verdade contra bots nas dificuldades Fácil, Média ou Difícil, até offline.
 
@@ -36,7 +36,7 @@ PRINCIPAIS RECURSOS
 - Carreira: modo offline com 4 divisões de 8 clubes, copa, transferências e diretoria exigente
 - Técnico: ordens em tempo real, Prancheta Tática, pings e setas que só o seu time vê
 - 286 jogadores com nome próprio de 56 países, cada um com 7 atributos e o seu número clássico
-- Atributos opcionais do jogador e a Liga dos Técnicos com 3 classificações da Steam
+- Atributos opcionais do jogador, a Liga dos Técnicos e 3 rankings da Steam
 - Bots em três níveis, offline no Treino e preenchendo vagas nas salas online
 - Convites da Steam, navegador de partidas, lobby e chat na partida via Steam Relay
 - Cinco atmosferas, quatro estádios e uma torcida que cresce com o número de jogadores
@@ -45,7 +45,7 @@ PRINCIPAIS RECURSOS
 
 QUEM FAZ O RIKOGOL
 ------------------------------------------------------------
-Rikogol é um projeto de uma pessoa só: é desenvolvido e publicado de forma independente por Deniz Durusoy, na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e saiu do Acesso Antecipado com a versão 1.0 em 7 de dezembro de 2026.
+Rikogol é um projeto de uma pessoa só: é desenvolvido e publicado de forma independente por Deniz Durusoy, na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e saiu dele com a versão 1.0 em 7 de dezembro de 2026.
 
 Kit de imprensa: https://rikogol.com/pt-br/press/
 Deniz Durusoy na Steam: https://store.steampowered.com/developer/denizdurusoy

@@ -170,7 +170,7 @@ C = {
            "cards.",
         6: "The Career club screen: the next match, the season objective and the Board’s confidence.",
         7: "The Career league table for Division 4: eight clubs, with the week’s results beside it.",
-        8: "A player card: 7 attributes and an OVR.",
+        8: "A player card: 7 attributes and an overall rating (OVR).",
         9: "The Head Coach League: 10 opponents, each with their own head coach, style and IQ.",
         10: "Player Build: Speed, Agility, Shot and Power, each from 1 to 5 and always adding up to 12, with presets "
             "such as Speedy Winger and The Wall.",
@@ -247,8 +247,9 @@ P = {
         "is a real 5v5 Rikogol match with the player’s own squad, coached from the touchline, played in person or "
         "taken as a quick result. The Head Coach now gives individual players orders in real time and sets the "
         "team’s tactics on the Tactics Board; the bots are 286 named players from 56 countries, each playing their "
-        "position in a classic number; optional player builds set Speed, Agility, Shot and Power; and the Head Coach "
-        "League comes with 3 Steam leaderboards.",
+        "position in a classic number; optional player builds set Speed, Agility, Shot and Power; and there are the "
+        "Head Coach League and 3 Steam leaderboards: All time and This week for the League, and the Online coach "
+        "rating for online matches.",
         "Friends join straight from the Steam friends list, and matches run over Steam’s relay network with no "
         "port forwarding and no extra account. With no full lobby, Training › Versus Bots offers a real match "
         "against Easy, Medium or Hard bots, even offline.",
@@ -260,7 +261,7 @@ P = {
         "Career: an offline mode with 4 divisions of 8 clubs, a cup, transfers and a board to answer to",
         "Head Coach: real-time orders, a Tactics Board, and pings and arrows only your own team can see",
         "286 named players from 56 countries, each with 7 attributes and a classic number",
-        "Optional player builds and the Head Coach League with 3 Steam leaderboards",
+        "Optional player builds, the Head Coach League and 3 Steam leaderboards",
         "Bots at three levels, offline in Training and as seat-fillers in online rooms",
         "Steam invites, match browser, lobby and in-match chat over Steam Relay",
         "Five atmospheres, four stadiums and stands that fill up with more players",
@@ -290,8 +291,9 @@ P = {
                 "Tactics Board sets the team’s mentality, attack direction, build-up and pressing. The bots are now "
                 "286 named players from 56 countries, each with 7 attributes and an OVR, playing their positions in "
                 "their classic numbers. In Player Build, Speed, Agility, Shot and Power always add up to 12, and the "
-                "default 3-3-3-3 plays exactly like Rikogol always has; in the Head Coach League, a team exactly as "
-                "strong as each of its 10 opponents climbs 3 Steam leaderboards.",
+                "default 3-3-3-3 plays exactly like Rikogol always has. In the Head Coach League, the team is "
+                "exactly as strong as each of its 10 opponents, and there are 3 Steam leaderboards: All time and "
+                "This week for the League, and the Online coach rating, earned as Head Coach in online matches.",
                 "Rikogol has now left Early Access, and the promise on its store page has been kept: “Anyone who "
                 "buys during Early Access gets the full version at no extra cost.” Online, players on 1.0 can’t join "
                 "rooms with players on earlier versions; Steam normally updates the game automatically.",

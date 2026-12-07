@@ -25,7 +25,7 @@ Rikogol es fútbol arcade para jugar en línea con amigos. Bastan dos controles 
 
 Los partidos van de duelos uno contra uno en una cancha diminuta a clásicos 11v11 en un estadio lleno, con hasta 24 personas por partido. El toque propio del juego es el director técnico: un jugador de cada equipo puede salir de la cancha, cambiar la formación a mitad de partido y guiar a los suyos con marcas y flechas que solo su equipo puede ver.
 
-La versión 1.0 suma Carrera, un modo sin conexión: 4 divisiones de 8 clubes, empezando desde abajo, donde cada partido es un verdadero encuentro 5v5 de Rikogol con la propia plantilla, para dirigirlo desde la banda, jugarlo en la cancha o ir directo a un resultado rápido. El director técnico ahora da órdenes en tiempo real a cada jugador y define las tácticas del equipo en la Pizarra táctica; los bots son 286 jugadores con nombre propio, de 56 países, cada uno en su posición y con su número clásico; los atributos opcionales del jugador ajustan Velocidad, Agilidad, Tiro y Fuerza; y la Liga de DT llega con 3 clasificaciones de Steam.
+La versión 1.0 suma Carrera, un modo sin conexión con 4 divisiones de 8 clubes en el que se empieza desde abajo. Cada partido es un verdadero encuentro 5v5 de Rikogol con la propia plantilla, que se puede dirigir desde la banda, jugar en la cancha o resolver con un resultado rápido. El director técnico ahora da órdenes en tiempo real a cada jugador y define las tácticas del equipo en la Pizarra táctica; los bots son 286 jugadores con nombre propio, de 56 países, cada uno en su posición y con su número clásico; los atributos opcionales del jugador ajustan Velocidad, Agilidad, Tiro y Fuerza; y además están la Liga de DT y 3 clasificaciones de Steam: Histórica y Esta semana, de la Liga, y la Puntuación de DT en línea, de los partidos en línea.
 
 Los amigos se unen directamente desde la lista de amigos de Steam, y los partidos funcionan a través de Steam Relay, sin abrir puertos ni crear cuentas extra. Si la sala no se llena, Entrenamiento › Contra Bots ofrece un partido de verdad contra bots de dificultad Fácil, Media o Difícil, incluso sin conexión.
 
@@ -36,7 +36,7 @@ CARACTERÍSTICAS PRINCIPALES
 - Carrera: modo sin conexión con 4 divisiones de 8 clubes, copa, transferencias y una directiva
 - Director técnico: órdenes en tiempo real, Pizarra táctica, marcas y flechas que solo ve tu equipo
 - 286 jugadores con nombre propio de 56 países, cada uno con 7 atributos y su número clásico
-- Atributos opcionales del jugador y la Liga de DT con 3 clasificaciones de Steam
+- Atributos opcionales del jugador, la Liga de DT y 3 clasificaciones de Steam
 - Bots de tres niveles: sin conexión en Entrenamiento y para llenar lugares vacíos en las salas en línea
 - Invitaciones de Steam, buscador de partidas y chat de sala y de partido, con conexión por Steam Relay
 - Cinco atmósferas, cuatro estadios y una afición que crece con la cantidad de jugadores
@@ -45,7 +45,7 @@ CARACTERÍSTICAS PRINCIPALES
 
 QUIÉN HACE RIKOGOL
 ------------------------------------------------------------
-Rikogol es un proyecto de una sola persona: Deniz Durusoy lo desarrolla y lo publica de forma independiente desde Turquía. El juego salió en Acceso anticipado en Steam el 14 de septiembre de 2026 y dejó el Acceso anticipado con la versión 1.0 el 7 de diciembre de 2026.
+Rikogol es un proyecto de una sola persona: Deniz Durusoy lo desarrolla y lo publica de forma independiente desde Turquía. El juego salió en Acceso anticipado en Steam el 14 de septiembre de 2026 y lo dejó con la versión 1.0 el 7 de diciembre de 2026.
 
 Kit de prensa: https://rikogol.com/es/press/
 Deniz Durusoy en Steam: https://store.steampowered.com/developer/denizdurusoy

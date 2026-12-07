@@ -255,13 +255,14 @@ P = {
         "hasta 24 personas por partido. El toque propio del juego es el director técnico: un jugador de cada equipo "
         "puede salir de la cancha, cambiar la formación a mitad de partido y guiar a los suyos con marcas y flechas "
         "que solo su equipo puede ver.",
-        "La versión 1.0 suma Carrera, un modo sin conexión: 4 divisiones de 8 clubes, empezando desde abajo, donde "
-        "cada partido es un verdadero encuentro 5v5 de Rikogol con la propia plantilla, para dirigirlo desde la "
-        "banda, jugarlo en la cancha o ir directo a un resultado rápido. El director técnico ahora da órdenes en "
-        "tiempo real a cada jugador y define las tácticas del equipo en la Pizarra táctica; los bots son 286 "
+        "La versión 1.0 suma Carrera, un modo sin conexión con 4 divisiones de 8 clubes en el que se empieza desde "
+        "abajo. Cada partido es un verdadero encuentro 5v5 de Rikogol con la propia plantilla, que se puede dirigir "
+        "desde la banda, jugar en la cancha o resolver con un resultado rápido. El director técnico ahora da órdenes "
+        "en tiempo real a cada jugador y define las tácticas del equipo en la Pizarra táctica; los bots son 286 "
         "jugadores con nombre propio, de 56 países, cada uno en su posición y con su número clásico; los atributos "
-        "opcionales del jugador ajustan Velocidad, Agilidad, Tiro y Fuerza; y la Liga de DT llega con 3 "
-        "clasificaciones de Steam.",
+        "opcionales del jugador ajustan Velocidad, Agilidad, Tiro y Fuerza; y además están la Liga de DT y 3 "
+        "clasificaciones de Steam: Histórica y Esta semana, de la Liga, y la Puntuación de DT en línea, de los "
+        "partidos en línea.",
         "Los amigos se unen directamente desde la lista de amigos de Steam, y los partidos funcionan a través de Steam "
         "Relay, sin abrir puertos ni crear cuentas extra. Si la sala no se llena, Entrenamiento › Contra Bots ofrece "
         "un partido de verdad contra bots de dificultad Fácil, Media o Difícil, incluso sin conexión.",
@@ -273,7 +274,7 @@ P = {
         "Carrera: modo sin conexión con 4 divisiones de 8 clubes, copa, transferencias y una directiva",
         "Director técnico: órdenes en tiempo real, Pizarra táctica, marcas y flechas que solo ve tu equipo",
         "286 jugadores con nombre propio de 56 países, cada uno con 7 atributos y su número clásico",
-        "Atributos opcionales del jugador y la Liga de DT con 3 clasificaciones de Steam",
+        "Atributos opcionales del jugador, la Liga de DT y 3 clasificaciones de Steam",
         "Bots de tres niveles: sin conexión en Entrenamiento y para llenar lugares vacíos en las salas en línea",
         "Invitaciones de Steam, buscador de partidas y chat de sala y de partido, con conexión por Steam Relay",
         "Cinco atmósferas, cuatro estadios y una afición que crece con la cantidad de jugadores",
@@ -293,22 +294,23 @@ P = {
             "paras": [
                 "Carrera es un nuevo modo sin conexión en el menú principal: hay 4 divisiones de 8 clubes, y el "
                 "jugador elige un club de la División 4 para llevarlo a lo más alto. En cada temporada, los 2 "
-                "primeros ascienden y los 2 últimos descienden, entre una jornada de liga y otra se juega una copa "
-                "con los 32 clubes y cada partido es un partido real de Rikogol, 5 contra 5, con la propia "
-                "plantilla, para dirigir desde la banda, jugar uno mismo o ir directo a un resultado rápido. "
-                "Alrededor de los partidos están los ingresos por entradas, un patrocinador de temporada, los "
-                "sueldos, las transferencias, las mejoras para el estadio y el centro de entrenamiento y una "
-                "Directiva que fija un objetivo para la temporada y despide al DT si se le agota la confianza.",
-                "Como director técnico, ahora se dirige el partido mientras se juega: al arrastrar a un jugador a un "
-                "punto de la cancha, un menú circular pregunta qué debe hacer ahí, y la Pizarra táctica define la "
+                "primeros ascienden y los 2 últimos descienden, y entre una jornada de liga y otra se juega una copa "
+                "con los 32 clubes. Cada partido es un partido real de Rikogol, 5 contra 5, con la propia plantilla, "
+                "que se puede dirigir desde la banda, jugar uno mismo o resolver con un resultado rápido. Fuera de "
+                "la cancha están los ingresos por entradas, un patrocinador de temporada, los sueldos, las "
+                "transferencias, las mejoras para el estadio y el centro de entrenamiento y una Directiva que fija "
+                "un objetivo para la temporada y despide al DT si se le agota la confianza.",
+                "Ahora el director técnico dirige el partido mientras se juega: al arrastrar a un jugador a un punto "
+                "de la cancha, un menú circular pregunta qué debe hacer ahí, y la Pizarra táctica define la "
                 "mentalidad, la dirección de ataque, la salida y la presión del equipo. Los bots ahora son 286 "
                 "jugadores con nombre propio, de 56 países, cada uno con 7 atributos y su GEN, que juegan en su "
                 "posición con su número clásico. En Atributos del Jugador, Velocidad, Agilidad, Tiro y Fuerza "
-                "siempre suman 12, y el 3-3-3-3 predeterminado se juega exactamente como el Rikogol de siempre; en "
-                "la Liga de DT, un equipo con exactamente la misma fuerza que cada uno de sus 10 rivales compite en "
-                "3 clasificaciones de Steam.",
+                "siempre suman 12, y el 3-3-3-3 predeterminado se juega exactamente como el Rikogol de siempre. En "
+                "la Liga de DT, el equipo tiene exactamente la misma fuerza que cada uno de sus 10 rivales, y hay 3 "
+                "clasificaciones de Steam: Histórica y Esta semana, de la Liga, y la Puntuación de DT en línea, que "
+                "se obtiene como DT en partidos en línea.",
                 "Rikogol ya salió del Acceso anticipado, y la promesa de su página en la tienda se cumplió: “Quien "
-                "lo compre durante el Acceso anticipado recibirá la versión completa sin costo extra”. En línea, los "
+                "lo compre durante el acceso anticipado recibirá la versión completa sin costo extra”. En línea, los "
                 "jugadores con la 1.0 no pueden unirse a salas con jugadores que tengan una versión anterior; Steam "
                 "normalmente actualiza el juego de forma automática.",
             ],
@@ -453,8 +455,8 @@ P = {
     "dev_title": "Quién hace Rikogol",
     "dev_text": [
         "Rikogol es un proyecto de una sola persona: Deniz Durusoy lo desarrolla y lo publica de forma independiente "
-        "desde Turquía. El juego salió en Acceso anticipado en Steam el 14 de septiembre de 2026 y dejó el Acceso "
-        "anticipado con la versión 1.0 el 7 de diciembre de 2026.",
+        "desde Turquía. El juego salió en Acceso anticipado en Steam el 14 de septiembre de 2026 y lo dejó con la "
+        "versión 1.0 el 7 de diciembre de 2026.",
     ],
     "dev_link": "Deniz Durusoy en Steam",
     "contact_title": "Contacto",

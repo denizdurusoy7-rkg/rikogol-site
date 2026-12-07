@@ -25,7 +25,7 @@ Rikogol is arcade football you play online with your friends. Two controls — m
 
 Matches run from one-on-one duels on a tiny pitch to 11v11 derbies in a packed stadium, with up to 24 people in one match. Rikogol’s own twist is the Head Coach: one player per team can leave the pitch, switch the formation mid-match and guide the team with pings and arrows that only their own side can see.
 
-Version 1.0 adds Career, an offline mode: 4 divisions of 8 clubs, starting at the bottom, where every match is a real 5v5 Rikogol match with the player’s own squad, coached from the touchline, played in person or taken as a quick result. The Head Coach now gives individual players orders in real time and sets the team’s tactics on the Tactics Board; the bots are 286 named players from 56 countries, each playing their position in a classic number; optional player builds set Speed, Agility, Shot and Power; and the Head Coach League comes with 3 Steam leaderboards.
+Version 1.0 adds Career, an offline mode: 4 divisions of 8 clubs, starting at the bottom, where every match is a real 5v5 Rikogol match with the player’s own squad, coached from the touchline, played in person or taken as a quick result. The Head Coach now gives individual players orders in real time and sets the team’s tactics on the Tactics Board; the bots are 286 named players from 56 countries, each playing their position in a classic number; optional player builds set Speed, Agility, Shot and Power; and there are the Head Coach League and 3 Steam leaderboards: All time and This week for the League, and the Online coach rating for online matches.
 
 Friends join straight from the Steam friends list, and matches run over Steam’s relay network with no port forwarding and no extra account. With no full lobby, Training › Versus Bots offers a real match against Easy, Medium or Hard bots, even offline.
 
@@ -36,7 +36,7 @@ KEY FEATURES
 - Career: an offline mode with 4 divisions of 8 clubs, a cup, transfers and a board to answer to
 - Head Coach: real-time orders, a Tactics Board, and pings and arrows only your own team can see
 - 286 named players from 56 countries, each with 7 attributes and a classic number
-- Optional player builds and the Head Coach League with 3 Steam leaderboards
+- Optional player builds, the Head Coach League and 3 Steam leaderboards
 - Bots at three levels, offline in Training and as seat-fillers in online rooms
 - Steam invites, match browser, lobby and in-match chat over Steam Relay
 - Five atmospheres, four stadiums and stands that fill up with more players

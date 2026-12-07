@@ -164,7 +164,7 @@ C = {
         5: "Bir Kariyer maçında Taktik Tahtası: zihniyet, hücum yönü, oyun kurma, baskı ve 4 taktik kartı.",
         6: "Kariyer'de kulüp ekranı: sıradaki maç, sezon hedefi ve yönetimin güveni.",
         7: "Kariyer'de 4. Lig puan tablosu: sekiz kulüp ve yanında haftanın sonuçları.",
-        8: "Bir oyuncu kartı: 7 özellik ve bir GEN değeri.",
+        8: "Bir oyuncu kartı: 7 özellik ve genel değer (GEN).",
         9: "Teknik Direktör Ligi: her birinin kendi teknik direktörü, oyun tarzı ve futbol aklı olan 10 rakip.",
         10: "Oyuncu Yapısı: her biri 1 ile 5 arasında olan ve toplamı her zaman 12 eden Hız, Çeviklik, Şut ve Güç; "
             "altında Hızlı kanat ve Duvar gibi hazır şablonlar.",
@@ -244,7 +244,8 @@ P = {
         "hızlı sonuç almak arasında seçim yapılıyor. Teknik direktör artık oyunculara maç oynanırken gerçek zamanlı "
         "talimatlar veriyor ve takımın taktiklerini Taktik Tahtası'ndan belirliyor; botlar 56 ülkeden, klasik "
         "numaralarıyla kendi pozisyonlarında oynayan isimli 286 oyuncu; isteğe bağlı oyuncu yapıları Hız, Çeviklik, "
-        "Şut ve Güç değerlerini belirliyor; Teknik Direktör Ligi de 3 Steam liderlik tablosuyla geliyor.",
+        "Şut ve Güç değerlerini belirliyor; bir de Teknik Direktör Ligi ve 3 Steam liderlik tablosu var: lig için "
+        "Tüm zamanlar ve Bu hafta, online maçlar için Çevrimiçi TD Puanı.",
         "Arkadaşlar doğrudan Steam arkadaş listesinden katılıyor; maçlar Steam Relay üzerinden, port açmaya ve ekstra "
         "hesaba gerek kalmadan oynanıyor. Lobi dolmadığında Antrenman › Botlara Karşı modunda Kolay, Orta ya da Zor "
         "botlarla, çevrimdışıyken bile gerçek bir maç oynanabiliyor.",
@@ -256,7 +257,7 @@ P = {
         "Kariyer: 8'er kulüplü 4 lig, kupa, transferler ve hesap soran yönetimle çevrimdışı mod",
         "Teknik direktör: gerçek zamanlı talimatlar, Taktik Tahtası, yalnızca kendi takımının gördüğü ping ve oklar",
         "56 ülkeden isimli 286 oyuncu; her birinin 7 özelliği ve klasik bir numarası var",
-        "İsteğe bağlı oyuncu yapıları ve 3 Steam liderlik tablosuyla Teknik Direktör Ligi",
+        "İsteğe bağlı oyuncu yapıları, Teknik Direktör Ligi ve 3 Steam liderlik tablosu",
         "Üç seviyede botlar: Antrenman'da çevrimdışı, online odalarda boş koltukları doldurmak için",
         "Steam daveti, maç tarayıcısı, lobi ve maç içi sohbet; altyapıda Steam Relay",
         "Beş atmosfer, dört stadyum ve kadrolar büyüdükçe dolan tribünler",
@@ -286,9 +287,9 @@ P = {
                 "oyun kurma biçimini ve baskısını belirliyor. Botlar artık 56 ülkeden isimli 286 oyuncu: her birinin "
                 "7 özelliği ve bir GEN değeri var, hepsi de klasik numaralarıyla kendi pozisyonlarında oynuyor. "
                 "Oyuncu Yapısı ekranında Hız, Çeviklik, Şut ve Güç değerlerinin toplamı her zaman 12 ve varsayılan "
-                "3-3-3-3 ile Rikogol tam olarak hep oynandığı gibi oynanıyor; Teknik Direktör Ligi'nde ise 10 "
-                "rakibinin her biriyle tam olarak aynı güçteki bir takım yönetiliyor ve sonuçlar 3 Steam liderlik "
-                "tablosuna yansıyor.",
+                "3-3-3-3 ile Rikogol tam olarak hep oynandığı gibi oynanıyor. Teknik Direktör Ligi'nde yönetilen "
+                "takım, 10 rakibinin her biriyle tam olarak aynı güçte. 3 Steam liderlik tablosu var: lig için Tüm "
+                "zamanlar ve Bu hafta, online maçlar için de teknik direktör olarak kazanılan Çevrimiçi TD Puanı.",
                 "Rikogol artık Erken Erişim'den çıktı ve mağaza sayfasında verilen söz tutuldu: “Erken Erişim "
                 "sırasında satın alan herkes tam sürüme ek ücret ödemeden sahip olur.” Online oyunda 1.0 sürümündeki "
                 "oyuncular, önceki sürümlerdeki oyuncuların bulunduğu odalara katılamıyor; Steam oyunu normalde "

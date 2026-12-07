@@ -161,8 +161,8 @@ C = {
     "alts": {
         1: "Ein Tor gegen Bots mit eigenem Namen: Das TOR!-Banner zeigt den Torschützen, Konfetti fällt, in der Ecke "
            "warten die Taktikkarten des Kapitäns.",
-        2: "Anstoß: Spieler mit eigenem Namen aus vielen Ländern, die Flagge neben dem Namen, stehen mit ihren "
-           "klassischen Rückennummern bereit.",
+        2: "Anstoß: Spieler mit eigenem Namen aus vielen Ländern stehen mit ihren klassischen Rückennummern bereit, "
+           "neben jedem Namen die Landesflagge.",
         3: "Zwei Spieler an einem PC, P1 und P2, spielen im selben Team gegen Bots mit eigenem Namen.",
         4: "Der Cheftrainer zieht einen Spieler an eine Stelle, und ein Ring fragt „Was dort tun?“: Dort warten, "
            "Ball fordern, Direkt schießen, Direkt passen, Weg zustellen, Nächsten decken und mehr.",

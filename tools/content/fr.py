@@ -190,7 +190,7 @@ C = _typo({
            "et les 4 cartes tactiques.",
         6: "L’écran du club en Carrière : le prochain match, l’objectif de saison et la confiance de la direction.",
         7: "Le classement de la Division 4 en Carrière : huit clubs, avec les résultats de la journée.",
-        8: "Une fiche de joueur : 7 caractéristiques et un GÉN.",
+        8: "Une fiche de joueur : 7 caractéristiques et une note globale (GÉN).",
         9: "La Ligue des Entraîneurs : 10 adversaires, chacun avec son propre entraîneur, son style et son QI.",
         10: "Profil du Joueur : Vitesse, Agilité, Tir et Puissance, de 1 à 5 chacune et toujours 12 au total, avec "
             "des préréglages comme Ailier Rapide et Le Mur.",

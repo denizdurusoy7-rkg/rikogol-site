@@ -170,7 +170,7 @@ C = {
            "cartas táticas.",
         6: "A tela do clube na Carreira: a próxima partida, a meta da temporada e a confiança da diretoria.",
         7: "A tabela da Divisão 4 na Carreira: oito clubes e os resultados da rodada.",
-        8: "A ficha de um jogador: 7 atributos e um GER.",
+        8: "A ficha de um jogador: 7 atributos e a nota geral (GER).",
         9: "A Liga dos Técnicos: 10 adversários, cada um com seu próprio técnico, estilo e QI.",
         10: "Atributos do Jogador: Velocidade, Agilidade, Chute e Força, cada um de 1 a 5 e sempre somando 12, com "
             "modelos prontos como Ponta Veloz e Paredão.",
@@ -246,12 +246,13 @@ P = {
         "As partidas vão de duelos um contra um numa quadra minúscula a clássicos 11v11 num estádio lotado, com até "
         "24 pessoas por partida. O toque único do jogo é o técnico: um jogador de cada time pode sair de campo, trocar "
         "o esquema tático no meio da partida e orientar o time com pings e setas que só o próprio time enxerga.",
-        "A versão 1.0 traz a Carreira, um modo offline: 4 divisões de 8 clubes, começando lá embaixo, em que cada "
+        "A versão 1.0 traz a Carreira, um modo offline com 4 divisões de 8 clubes em que se começa lá embaixo. Cada "
         "partida é uma partida de verdade de Rikogol, em 5v5, com o próprio elenco, para comandar da beira do campo, "
         "jogar pessoalmente ou ir direto ao resultado rápido. O técnico agora dá ordens em tempo real a cada jogador "
         "e define as táticas do time na Prancheta Tática; os bots são 286 jogadores com nome próprio, de 56 países, "
         "cada um na sua posição e com o seu número clássico; os atributos opcionais do jogador definem Velocidade, "
-        "Agilidade, Chute e Força; e a Liga dos Técnicos vem com 3 classificações da Steam.",
+        "Agilidade, Chute e Força; e há ainda a Liga dos Técnicos e 3 rankings da Steam: Geral e Esta semana, da "
+        "Liga, e o Índice de técnico online, das partidas online.",
         "Os amigos entram direto pela lista de amigos da Steam, e as partidas rodam pelo Steam Relay, sem "
         "abrir portas nem criar conta extra. Se a sala não encher, Treino › Contra Bots oferece uma partida de verdade "
         "contra bots nas dificuldades Fácil, Média ou Difícil, até offline.",
@@ -263,7 +264,7 @@ P = {
         "Carreira: modo offline com 4 divisões de 8 clubes, copa, transferências e diretoria exigente",
         "Técnico: ordens em tempo real, Prancheta Tática, pings e setas que só o seu time vê",
         "286 jogadores com nome próprio de 56 países, cada um com 7 atributos e o seu número clássico",
-        "Atributos opcionais do jogador e a Liga dos Técnicos com 3 classificações da Steam",
+        "Atributos opcionais do jogador, a Liga dos Técnicos e 3 rankings da Steam",
         "Bots em três níveis, offline no Treino e preenchendo vagas nas salas online",
         "Convites da Steam, navegador de partidas, lobby e chat na partida via Steam Relay",
         "Cinco atmosferas, quatro estádios e uma torcida que cresce com o número de jogadores",
@@ -284,19 +285,20 @@ P = {
             "paras": [
                 "A Carreira é um novo modo offline no menu principal: são 4 divisões de 8 clubes, e o jogador "
                 "escolhe um clube da Divisão 4 para levá-lo até o topo. A cada temporada, os 2 primeiros sobem e os "
-                "2 últimos caem, uma copa com todos os 32 clubes é disputada entre as rodadas da liga e cada partida "
-                "é um jogo de verdade do Rikogol, 5 contra 5, com o próprio elenco, para comandar da beira do campo, "
-                "jogar pessoalmente ou ficar com um resultado rápido. Em volta das partidas há renda de bilheteria, "
-                "um patrocinador para a temporada, salários, transferências, melhorias no estádio e no centro de "
-                "treinamento e uma Diretoria que define uma meta para a temporada e demite o técnico se a confiança "
-                "acabar.",
+                "2 últimos caem, e uma copa com todos os 32 clubes é disputada entre as rodadas da liga. Cada "
+                "partida é um jogo de verdade do Rikogol, 5 contra 5, com o próprio elenco, para comandar da beira "
+                "do campo, jogar pessoalmente ou ficar com um resultado rápido. Fora de campo, há renda de "
+                "bilheteria, um patrocinador para a temporada, salários, transferências, melhorias no estádio e no "
+                "centro de treinamento e uma Diretoria que define uma meta para a temporada e demite o técnico se a "
+                "confiança acabar.",
                 "Como técnico, agora é possível comandar a partida com a bola rolando: ao arrastar um jogador até um "
                 "ponto do campo, um menu circular pergunta o que fazer ali, e a Prancheta Tática define a "
                 "mentalidade, a direção do ataque, a construção e a pressão do time. Os bots agora são 286 jogadores "
                 "com nome próprio, de 56 países, cada um com 7 atributos e um GER, jogando nas suas posições com os "
                 "seus números clássicos. Em Atributos do Jogador, Velocidade, Agilidade, Chute e Força sempre somam "
-                "12, e o padrão 3-3-3-3 é exatamente o Rikogol de sempre; na Liga dos Técnicos, um time exatamente "
-                "tão forte quanto cada um dos seus 10 adversários disputa 3 rankings da Steam.",
+                "12, e o padrão 3-3-3-3 é exatamente o Rikogol de sempre. Na Liga dos Técnicos, o time é exatamente "
+                "tão forte quanto cada um dos seus 10 adversários, e há 3 rankings da Steam: Geral e Esta semana, da "
+                "Liga, e o Índice de técnico online, obtido como técnico em partidas online.",
                 "O Rikogol saiu do Acesso Antecipado, e a promessa da página da loja foi cumprida: “Quem comprar "
                 "durante o Acesso Antecipado recebe a versão completa sem custo adicional.” No modo online, quem "
                 "está na 1.0 não pode entrar em salas com jogadores de versões anteriores; normalmente a Steam "
@@ -437,8 +439,8 @@ P = {
     "dev_title": "Quem faz o Rikogol",
     "dev_text": [
         "Rikogol é um projeto de uma pessoa só: é desenvolvido e publicado de forma independente por Deniz Durusoy, "
-        "na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e saiu do Acesso "
-        "Antecipado com a versão 1.0 em 7 de dezembro de 2026.",
+        "na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e saiu dele com a versão "
+        "1.0 em 7 de dezembro de 2026.",
     ],
     "dev_link": "Deniz Durusoy na Steam",
     "contact_title": "Contato",
