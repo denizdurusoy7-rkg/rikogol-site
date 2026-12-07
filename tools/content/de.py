@@ -131,8 +131,8 @@ C = {
                 "Atmosphären, du hast die Wahl. Je mehr Spieler, desto voller die Ränge – und wenn der Ball im Netz "
                 "zappelt, explodiert die Kurve hinter dem Tor.",
                 "Jeder Spieler auf dem Platz trägt Namen und Rückennummer, und der Name des Torschützen erscheint in "
-                "der Tor-Einblendung. Atmosphären ändern nur deinen eigenen Bildschirm – niemand kann es beim Gegner "
-                "regnen lassen.",
+                "der Tor-Einblendung. Der Host wählt die Atmosphäre für Online-Matches (Nacht, Tag, Sonnenuntergang, "
+                "Schnee oder Regen) – über die Zeile „Atmosphäre“ in den Host-Einstellungen des Raums.",
             ],
             "img": 17,
         },

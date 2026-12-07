@@ -127,8 +127,9 @@ C = {
             "body": [
                 "Night floodlights, midday sun, golden sunset, snow or rain: five atmospheres, take your pick. "
                 "The more players, the fuller the stands — and when the ball hits the net, the fans behind it erupt.",
-                "Every player on the pitch carries a name and a shirt number, and the scorer’s name lands on the goal "
-                "banner. Atmospheres change only your own screen — nobody can make it rain on a rival.",
+                "Every player on the pitch carries a name and a shirt number, and the scorer’s name lands on the "
+                "goal banner. The host picks the atmosphere for online matches (Night, Day, Sunset, Snow or Rain) "
+                "with the “Atmosphere” row in the room’s Host Settings.",
             ],
             "img": 17,
         },

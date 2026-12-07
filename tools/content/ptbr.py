@@ -130,7 +130,8 @@ C = {
                 "é sua. Quanto mais jogadores, mais lotada a arquibancada — e quando a bola estufa a rede, a torcida "
                 "atrás do gol explode.",
                 "Cada jogador em campo tem nome e número da camisa, e o nome de quem marcou aparece na faixa do gol. "
-                "A atmosfera muda só a sua tela — ninguém consegue fazer chover no campo do rival.",
+                "É o anfitrião quem escolhe a atmosfera das partidas online (Noite, Dia, Pôr do Sol, Neve ou Chuva) "
+                "na linha “Atmosfera” das Configurações do Anfitrião da sala.",
             ],
             "img": 17,
         },

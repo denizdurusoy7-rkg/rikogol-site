@@ -148,9 +148,10 @@ C = _typo({
                 "Projecteurs de nuit, soleil de midi, coucher de soleil doré, neige ou pluie : cinq atmosphères, à toi "
                 "de choisir. Plus il y a de joueurs, plus les tribunes sont pleines — et quand le ballon fait trembler "
                 "les filets, les supporters derrière le but explosent de joie.",
-                "Chaque joueur sur le terrain porte son nom et son numéro de maillot, et le nom du buteur apparaît sur "
-                "le bandeau du but. L’atmosphère ne change que ton propre écran — personne ne peut faire pleuvoir sur "
-                "son adversaire.",
+                "Chaque joueur sur le terrain porte son nom et son numéro de maillot, et le nom du buteur apparaît "
+                "sur le bandeau du but. C’est l’hôte qui choisit l’atmosphère des matchs en ligne (Nuit, Jour, "
+                "Coucher de Soleil, Neige ou Pluie) via la ligne « Atmosphère » dans les Paramètres de l’Hôte du "
+                "salon.",
             ],
             "img": 17,
         },
