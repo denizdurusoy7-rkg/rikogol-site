@@ -11,8 +11,9 @@ C = {
     "short": "ES",
     "path": "/es/",
     "title": "Rikogol — Fútbol arcade con física real, en línea con tus amigos",
-    "description": "Fútbol arcade con física real, en línea con tus amigos: del duelo 1v1 al clásico 11v11, con un "
-                   "director técnico por lado. En Acceso anticipado en Steam.",
+    "description": "Fútbol arcade con física real, en línea con tus amigos: de duelos 1v1 a clásicos 11v11, una "
+                   "Carrera sin conexión y órdenes en tiempo real como director técnico. Ya salió Rikogol 1.0 en "
+                   "Steam.",
     "og_image_alt": "Arte principal de Rikogol: una ficha roja y una azul se encuentran con el balón en el centro de la cancha, "
                     "bajo el logo de Rikogol.",
     "ui": {
@@ -23,9 +24,9 @@ C = {
         "cta": "Agrégalo a tu lista de deseados o cómpralo en Steam",
         "watch": "Ver el tráiler",
         "play": "Reproducir el tráiler",
-        "trailer_title": "Tráiler de jugabilidad",
-        "trailer_caption": "Rikogol — Tráiler de jugabilidad (0:50) · versión en inglés; la versión en español está en "
-                           "la página de Steam",
+        "trailer_title": "Tráiler 1.0",
+        "trailer_caption": "Rikogol — Tráiler 1.0 (0:36) · versión en inglés; la versión en español está en la "
+                           "página de Steam",
         "video_fallback": "Tu navegador no puede reproducir este video.",
         "download_mp4": "Descargar el tráiler (MP4)",
         "widget_title": "Rikogol en Steam",
@@ -44,27 +45,28 @@ C = {
     },
     "hero": {
         "tagline": "Fútbol arcade con física real, en línea con tus amigos.",
-        "sub": "Del 1v1 al clásico 11v11, con un director técnico por lado. "
-               "Dos controles, cero estadísticas, sin faltas ni fuera de lugar: solo habilidad.",
-        "facts": ["Acceso anticipado", "Windows y macOS", "Hasta 24 jugadores", "8 idiomas"],
+        "sub": "De duelos 1v1 a clásicos 11v11 con salas de Steam. Dos controles, sin faltas ni fuera de lugar. "
+               "Lleva un club a la cima en una Carrera sin conexión, da órdenes en tiempo real como director técnico "
+               "o juega contra bots con un amigo en una PC.",
+        "facts": ["1.0 — Versión completa", "Windows y macOS", "Hasta 24 jugadores", "8 idiomas"],
     },
     "band": {
         "kicker": "Ya disponible",
-        "title": "Ahora en Acceso anticipado",
-        "text": "Rikogol llegó a Steam el 14 de septiembre de 2026. Con la actualización más reciente (v1.8), el "
-                "fútbol en línea ahora está a un toque: Partida Rápida te lleva a una sala abierta (si hay una "
-                "partida en curso, directo a la cancha) o, si no encuentra ninguna, empieza tu propio 3v3 contra "
-                "bots y lo deja abierto para quien quiera unirse.",
+        "title": "Rikogol 1.0 — ya está disponible la versión completa",
+        "text": "Rikogol salió del Acceso anticipado el 7 de diciembre de 2026. El mismo fútbol arcade —dos "
+                "controles, física real, sin potenciadores—, ahora con una Carrera sin conexión, órdenes en tiempo "
+                "real como DT, 286 jugadores con nombre propio, de 56 países, en posiciones de fútbol de verdad, "
+                "atributos opcionales para tu propio jugador y la Liga de DT con clasificaciones de Steam.",
         "link": "Leer las notas de la actualización",
     },
     "pitch": {
         "kicker": "El juego",
         "title": "Muévete. Patea. Anota.",
         "paras": [
-            "Rikogol es fútbol arcade que juegas en línea con tus amigos. Dos controles —moverte y patear— y un motor "
-            "de física se encarga del resto: cada pase, cada rebote en la pared, cada tiro que roza el palo y entra. "
-            "Sin estadísticas de jugadores, sin dados, sin faltas, sin fuera de lugar. Si ganas, te lo ganaste. Si "
-            "pierdes, sabes exactamente por qué.",
+            "Rikogol es fútbol arcade que juegas en línea con tus amigos. Dos controles —moverte y patear— y un "
+            "motor de física que se encarga del resto: cada pase, cada rebote en la pared, cada tiro que roza el "
+            "palo y entra. Sin faltas, sin fuera de lugar, sin potenciadores. Si ganas, te lo ganaste. Si pierdes, "
+            "sabes exactamente por qué.",
             "Si creciste con fútbol de física en vista superior en una pestaña del navegador, ya sabes jugar. Ahora "
             "vive en Steam, con salas, tu lista de amigos y una cancha para 24 jugadores.",
         ],
@@ -82,7 +84,7 @@ C = {
                 "sala son tuyas: límite de goles, tiempo, potencia de tiro, contraseña.",
             ],
             "stat": ["24", "personas en un mismo partido: 22 en la cancha y un director técnico de cada lado"],
-            "img": 7,
+            "img": 16,
         },
         {
             "id": "head-coach",
@@ -94,7 +96,7 @@ C = {
                 "que solo tu equipo puede ver.",
                 "El rival nunca las recibe: el host las filtra antes de que salgan.",
             ],
-            "img": 2,
+            "img": 15,
         },
         {
             "id": "bots",
@@ -109,7 +111,7 @@ C = {
                 "amigo que entra toma al instante el lugar de un bot, incluso a mitad de partido. Los bots solo juegan "
                 "en la cancha: nunca ocupan el puesto de director técnico.",
             ],
-            "img": 5,
+            "img": 14,
         },
         {
             "id": "invites",
@@ -122,7 +124,7 @@ C = {
                 "Hasta 24 personas en un partido: 22 en la cancha y un director técnico de cada lado",
                 "Chat de sala y de partido",
             ],
-            "img": 3,
+            "img": 11,
         },
         {
             "id": "atmospheres",
@@ -136,7 +138,7 @@ C = {
                 "en el cartel del gol. La atmósfera solo cambia tu pantalla: nadie puede hacer que llueva en la cancha "
                 "del rival.",
             ],
-            "img": 10,
+            "img": 17,
         },
     ],
     "extras_title": "Y eso no es todo",
@@ -149,7 +151,7 @@ C = {
         },
         {
             "icon": "trophy",
-            "title": "65 Logros de Steam",
+            "title": "73 Logros de Steam",
             "text": "Entrenamiento cuando quieras: afina tus tiros solo o enfréntate a bots. Steam Cloud mantiene tu "
                     "configuración en cualquier computadora.",
         },
@@ -161,25 +163,37 @@ C = {
         "hint": "Selecciona una captura para ampliarla.",
     },
     "alts": {
-        1: "¡Gol! El cartel de gol muestra el nombre de quien anotó mientras cae confeti frente a una tribuna llena.",
-        2: "Saque inicial de un partido 11v11 mientras un director técnico elige la formación en el tablero táctico.",
-        3: "La sala: dos equipos completos de once y los ajustes del host para estadio, tamaño del equipo, límites de "
-           "goles y de tiempo, potencia de tiro, modo de director técnico y contraseña.",
-        4: "Varios bots, cada uno con la etiqueta BOT junto a su nombre, se acercan al arco en el segundo tiempo.",
-        5: "Anota un bot: el cartel de gol muestra su nombre mientras vuela confeti alrededor de la red.",
-        6: "Un duelo uno contra uno bajo la nieve.",
-        7: "Los dos equipos formados para el saque inicial de un 11v11, con las tribunas llenas de aficionados rojos "
-           "y azules.",
-        8: "Un 3v3 alrededor del círculo central a plena luz del día.",
-        9: "Un partido de día cerca de la mitad de la cancha, frente a tribunas llenas de aficionados rojos y azules.",
-        10: "Un partido bajo la lluvia, con gotas salpicando la cancha junto a una tribuna llena.",
-        11: "Un partido a la luz dorada del atardecer, con un jugador conduciendo el balón hacia el arco.",
-        12: "Una marca del director técnico y una flecha de pase en la cancha durante un partido lleno.",
-        13: "El buscador de Partidas Abiertas, que muestra cada sala con su estadio, tamaño del equipo, límite de goles y "
-            "tiempo.",
-        14: "El cartel del segundo tiempo al reanudarse un partido 11v11 bajo la lluvia.",
-        15: "Fin del partido: el cartel de resultado anuncia al ganador, con el botón para volver a la sala.",
-        16: "El menú principal, con Entrenamiento, En Línea y Ajustes, sobre una cancha en vivo.",
+        1: "Gol contra bots con nombre propio: el cartel de gol muestra a quien anotó mientras cae confeti, con las "
+           "tarjetas tácticas del Capitán en la esquina.",
+        2: "Saque inicial: jugadores con nombre propio de muchos países, con su bandera junto al nombre, formados "
+           "con sus números clásicos.",
+        3: "Dos jugadores en una PC, P1 y P2, en el mismo equipo contra bots con nombre propio.",
+        4: "El DT arrastra a un jugador a un punto de la cancha y un menú circular pregunta “¿Qué debe hacer ahí?”: "
+           "Esperar ahí, Pedir el balón, Rematar de primera, Pasar de primera, Cerrar el paso, Marcar al más cercano "
+           "y otras opciones.",
+        5: "La Pizarra táctica en un partido de Carrera: mentalidad, dirección de ataque, salida, presión y las 4 "
+           "tarjetas tácticas.",
+        6: "La pantalla del club en Carrera: el próximo partido, el objetivo de la temporada y la confianza de la "
+           "directiva.",
+        7: "La tabla de la División 4 en Carrera: ocho clubes y los resultados de la jornada.",
+        8: "La ficha de un jugador: 7 atributos y su GEN.",
+        9: "La Liga de DT: 10 rivales, cada uno con su propio DT, estilo e IQ.",
+        10: "Atributos del Jugador: Velocidad, Agilidad, Tiro y Fuerza, cada uno de 1 a 5 y siempre con un total de "
+            "12, con perfiles predefinidos como Extremo Veloz y La Muralla.",
+        11: "¡Gol! El cartel de gol muestra el nombre de quien anotó mientras cae confeti frente a una tribuna llena.",
+        12: "P1 y P2 atacan juntos en una PC contra bots.",
+        13: "Varios bots, cada uno con la etiqueta BOT junto a su nombre, se acercan al arco en el segundo tiempo.",
+        14: "Anota un bot: el cartel de gol muestra su nombre mientras vuela confeti alrededor de la red.",
+        15: "Una marca del director técnico y una flecha de pase en la cancha durante un partido lleno.",
+        16: "Los dos equipos formados para el saque inicial de un 11v11, con las tribunas llenas de aficionados "
+            "rojos y azules.",
+        17: "Un partido bajo la lluvia, con gotas salpicando la cancha junto a una tribuna llena.",
+        18: "Un duelo uno contra uno bajo la nieve.",
+        19: "Un partido de día cerca de la mitad de la cancha, frente a tribunas llenas de aficionados rojos y "
+            "azules.",
+        20: "Un 3v3 alrededor del círculo central a plena luz del día.",
+        21: "Un partido a la luz dorada del atardecer, con un jugador conduciendo el balón hacia el arco.",
+        22: "El cartel del segundo tiempo al reanudarse un partido 11v11 bajo la lluvia.",
     },
     "community": {
         "kicker": "Comunidad",
@@ -191,7 +205,7 @@ C = {
     },
     "finale": {
         "title": "Nos vemos en la cancha",
-        "text": "Rikogol está en Acceso anticipado en Steam para Windows y macOS.",
+        "text": "Rikogol 1.0 ya está disponible en Steam para Windows y macOS.",
         "dev": "{dev} desarrolla Rikogol de forma independiente desde Turquía.",
     },
 }
@@ -199,8 +213,8 @@ C = {
 P = {
     "path": "/es/press/",
     "title": "Kit de prensa de Rikogol — ficha técnica, noticias e imágenes",
-    "description": "Kit de prensa de Rikogol: ficha técnica, noticia de la Actualización de Partida Rápida (v1.8), "
-                   "logos, arte principal, capturas y tráiler.",
+    "description": "Kit de prensa de Rikogol: ficha técnica, noticia del lanzamiento de la versión 1.0, logos, arte "
+                   "principal, capturas y tráiler.",
     "nav": ["Juego", "Ficha", "Noticias", "Descargas", "Contacto"],
     "h1": "Kit de prensa",
     "intro": "Todo lo que necesitas para escribir sobre Rikogol: ficha técnica, descripción, la noticia más reciente, "
@@ -213,32 +227,41 @@ P = {
         ("Desarrollo", "Deniz Durusoy"),
         ("Edición", "Deniz Durusoy"),
         ("País", "Turquía"),
-        ("Lanzamiento", "14 de septiembre de 2026 (Acceso anticipado)"),
-        ("Estado", "Acceso anticipado"),
-        ("Versión actual", "v1.8.0, Actualización de Partida Rápida"),
+        ("Lanzamiento", "7 de diciembre de 2026 (1.0); el Acceso anticipado comenzó el 14 de septiembre de 2026"),
+        ("Estado", "Lanzado (1.0)"),
+        ("Versión actual", "v1.0.0, Versión completa"),
+        ("Precio", "US$14.99"),
         ("Plataformas", "Windows, macOS (Steam)"),
         ("Jugadores", "Del 1v1 al 11v11 en línea, con hasta 24 personas por partido; el modo Contra Bots funciona "
                       "sin conexión, también para dos jugadores en una misma PC (co-op de sillón); soporte "
                       "completo para control"),
         ("Idiomas", "Inglés, turco, alemán, ruso, portugués (Brasil), español (Latinoamérica), francés, chino "
                     "simplificado"),
-        ("Logros", "65 Logros de Steam"),
+        ("Logros", "73 Logros de Steam"),
         ("Steam", "{store}"),
         ("Sitio web", "https://rikogol.com"),
         ("Contacto de prensa", "{email}"),
     ],
     "desc_title": "Descripción",
-    "desc_short": "Fútbol arcade con física real, en línea con tus amigos. Del 1v1 al clásico 11v11, con un director "
-                  "técnico por lado. Dos controles, cero estadísticas, sin faltas ni fuera de lugar: solo habilidad. "
-                  "Invita desde Steam y en segundos estás en la cancha, o juega ya contra bots de tres niveles.",
+    "desc_short": "Fútbol arcade con física real, en línea con tus amigos: de duelos 1v1 a clásicos 11v11 con salas "
+                  "de Steam. Dos controles, sin faltas ni fuera de lugar. Lleva un club a la cima en una Carrera sin "
+                  "conexión, da órdenes en tiempo real como director técnico o juega contra bots con un amigo en una "
+                  "PC.",
     "desc_long": [
         "Rikogol es fútbol arcade para jugar en línea con amigos. Bastan dos controles —moverse y patear— y un motor "
-        "de física se encarga del resto: cada pase, cada rebote en la pared, cada tiro que roza el palo y entra. No hay "
-        "estadísticas de jugadores, ni dados, ni faltas, ni fuera de lugar.",
+        "de física se encarga del resto: cada pase, cada rebote en la pared, cada tiro que roza el palo y entra. No "
+        "hay faltas, ni fuera de lugar, ni potenciadores.",
         "Los partidos van de duelos uno contra uno en una cancha diminuta a clásicos 11v11 en un estadio lleno, con "
         "hasta 24 personas por partido. El toque propio del juego es el director técnico: un jugador de cada equipo "
         "puede salir de la cancha, cambiar la formación a mitad de partido y guiar a los suyos con marcas y flechas "
         "que solo su equipo puede ver.",
+        "La versión 1.0 suma Carrera, un modo sin conexión: 4 divisiones de 8 clubes, empezando desde abajo, donde "
+        "cada partido es un verdadero encuentro 5v5 de Rikogol con la propia plantilla, para dirigirlo desde la "
+        "banda, jugarlo en la cancha o ir directo a un resultado rápido. El director técnico ahora da órdenes en "
+        "tiempo real a cada jugador y define las tácticas del equipo en la Pizarra táctica; los bots son 286 "
+        "jugadores con nombre propio, de 56 países, cada uno en su posición y con su número clásico; los atributos "
+        "opcionales del jugador ajustan Velocidad, Agilidad, Tiro y Fuerza; y la Liga de DT llega con 3 "
+        "clasificaciones de Steam.",
         "Los amigos se unen directamente desde la lista de amigos de Steam, y los partidos funcionan a través de Steam "
         "Relay, sin abrir puertos ni crear cuentas extra. Si la sala no se llena, Entrenamiento › Contra Bots ofrece "
         "un partido de verdad contra bots de dificultad Fácil, Media o Difícil, incluso sin conexión.",
@@ -247,17 +270,49 @@ P = {
     "features": [
         "Fútbol arcade con física real y dos controles: moverse y patear",
         "Del duelo 1v1 al clásico 11v11, hasta 24 personas por partido",
-        "Rol de director técnico: formaciones, marcas y flechas que solo ve tu equipo",
+        "Carrera: modo sin conexión con 4 divisiones de 8 clubes, copa, transferencias y una directiva",
+        "Director técnico: órdenes en tiempo real, Pizarra táctica, marcas y flechas que solo ve tu equipo",
+        "286 jugadores con nombre propio de 56 países, cada uno con 7 atributos y su número clásico",
+        "Atributos opcionales del jugador y la Liga de DT con 3 clasificaciones de Steam",
         "Bots de tres niveles: sin conexión en Entrenamiento y para llenar lugares vacíos en las salas en línea",
         "Invitaciones de Steam, buscador de partidas y chat de sala y de partido, con conexión por Steam Relay",
         "Cinco atmósferas, cuatro estadios y una afición que crece con la cantidad de jugadores",
         "Paletas para daltónicos, modo de alto contraste y controles reasignables",
-        "65 Logros de Steam, Steam Cloud y 8 idiomas",
+        "73 Logros de Steam, Steam Cloud y 8 idiomas",
     ],
     "news_title": "Últimas noticias",
     "news_read": "Leer las notas completas de la actualización en Steam",
     # la más reciente primero; la fecha ISO, el enlace de Steam y el id de cada clave están en NEWS (tools/build.py)
     "news": [
+        {
+            "key": "v100",
+            "date": "7 de diciembre de 2026",
+            "headline": "Ya salió Rikogol 1.0: Carrera, DT 2.0 y 286 jugadores con nombre propio",
+            "standfirst": "Llegó la 1.0: Carrera sin conexión con copa, transferencias y una directiva; órdenes del "
+                          "DT en tiempo real; 286 jugadores con nombre propio en puestos de verdad; y la Liga de DT.",
+            "paras": [
+                "Carrera es un nuevo modo sin conexión en el menú principal: hay 4 divisiones de 8 clubes, y el "
+                "jugador elige un club de la División 4 para llevarlo a lo más alto. En cada temporada, los 2 "
+                "primeros ascienden y los 2 últimos descienden, entre una jornada de liga y otra se juega una copa "
+                "con los 32 clubes y cada partido es un partido real de Rikogol, 5 contra 5, con la propia "
+                "plantilla, para dirigir desde la banda, jugar uno mismo o ir directo a un resultado rápido. "
+                "Alrededor de los partidos están los ingresos por entradas, un patrocinador de temporada, los "
+                "sueldos, las transferencias, las mejoras para el estadio y el centro de entrenamiento y una "
+                "Directiva que fija un objetivo para la temporada y despide al DT si se le agota la confianza.",
+                "Como director técnico, ahora se dirige el partido mientras se juega: al arrastrar a un jugador a un "
+                "punto de la cancha, un menú circular pregunta qué debe hacer ahí, y la Pizarra táctica define la "
+                "mentalidad, la dirección de ataque, la salida y la presión del equipo. Los bots ahora son 286 "
+                "jugadores con nombre propio, de 56 países, cada uno con 7 atributos y su GEN, que juegan en su "
+                "posición con su número clásico. En Atributos del Jugador, Velocidad, Agilidad, Tiro y Fuerza "
+                "siempre suman 12, y el 3-3-3-3 predeterminado se juega exactamente como el Rikogol de siempre; en "
+                "la Liga de DT, un equipo con exactamente la misma fuerza que cada uno de sus 10 rivales compite en "
+                "3 clasificaciones de Steam.",
+                "Rikogol ya salió del Acceso anticipado, y la promesa de su página en la tienda se cumplió: “Quien "
+                "lo compre durante el Acceso anticipado recibirá la versión completa sin costo extra”. En línea, los "
+                "jugadores con la 1.0 no pueden unirse a salas con jugadores que tengan una versión anterior; Steam "
+                "normalmente actualiza el juego de forma automática.",
+            ],
+        },
         {
             "key": "v180",
             "date": "8 de octubre de 2026",
@@ -390,15 +445,16 @@ P = {
         "keyart": "Arte principal sin logo",
     },
     "screens_title": "Capturas",
-    "screens_note": "16 capturas, JPG de 1920×1080. Selecciona una para abrirla en tamaño completo.",
+    "screens_note": "22 capturas, JPG de 1920×1080. Selecciona una para abrirla en tamaño completo.",
     "trailer_title": "Tráiler",
-    "trailer_text": "Tráiler de jugabilidad, 0:50, versión en inglés. La versión en español está en la página de Steam.",
+    "trailer_text": "Tráiler 1.0, 0:36, versión en inglés. La versión en español está en la página de Steam.",
     "trailer_mp4": "Descargar MP4 (1280×720, {size})",
     "trailer_steam": "Verlo en la página de Steam",
     "dev_title": "Quién hace Rikogol",
     "dev_text": [
-        "Rikogol es un proyecto de una sola persona: Deniz Durusoy lo desarrolla y lo publica de forma independiente desde Turquía. El juego salió en Acceso "
-        "anticipado en Steam el 14 de septiembre de 2026 y desde entonces se actualiza con regularidad.",
+        "Rikogol es un proyecto de una sola persona: Deniz Durusoy lo desarrolla y lo publica de forma independiente "
+        "desde Turquía. El juego salió en Acceso anticipado en Steam el 14 de septiembre de 2026 y dejó el Acceso "
+        "anticipado con la versión 1.0 el 7 de diciembre de 2026.",
     ],
     "dev_link": "Deniz Durusoy en Steam",
     "contact_title": "Contacto",

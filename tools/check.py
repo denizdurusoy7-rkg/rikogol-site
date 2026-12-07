@@ -7,7 +7,8 @@
 Checks: every internal URL referenced by any page (href, src, srcset, poster, data-large,
 meta images, CSS url(), manifest icons) answers 200; each page's lang, canonical and hreflang
 set; hreflang reciprocity; one h1, title, description, valid JSON-LD; img width/height;
-basic tag balance; content rules (brand mention placement, no prices, no forbidden claims).
+basic tag balance; content rules (brand mention placement, no prices except the one base-price row
+of each press fact sheet, no forbidden claims).
 --external also fetches every external link once.
 """
 import html.parser
@@ -226,6 +227,13 @@ def main():
         (r"DDoS", "DDoS claim"),
         (BRAND + r"\s*(2|on Steam)", "forbidden brand phrase"),
     ]
+    # The one allowed price: the base price row of each press fact sheet (HTML page and .txt), exactly once each.
+    price_rows = {"press/index.html": ("Price", "US$14.99"), "tr/press/index.html": ("Fiyat", "14,99 ABD doları"),
+                  "pt-br/press/index.html": ("Preço", "US$ 14,99"), "es/press/index.html": ("Precio", "US$14.99"),
+                  "press/files/rikogol-factsheet-en.txt": ("Price", "US$14.99"),
+                  "press/files/rikogol-factsheet-tr.txt": ("Fiyat", "14,99 ABD doları"),
+                  "press/files/rikogol-factsheet-pt-br.txt": ("Preço", "US$ 14,99"),
+                  "press/files/rikogol-factsheet-es.txt": ("Precio", "US$14.99")}
     served = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in (".git", "tools")]
@@ -237,6 +245,13 @@ def main():
         text = open(f, encoding="utf-8").read()
         if f.endswith(("OFL-Oswald.txt", "OFL-Manrope.txt", "OFL-Kanit.txt")):
             continue  # third-party licence text, not our copy
+        if rel in price_rows:
+            k, v = price_rows[rel]
+            row = re.escape(f"<dt>{k}</dt><dd>{v}</dd>") if rel.endswith(".html") else \
+                rf"(?m)^{re.escape(k)}:[ ]+{re.escape(v)}$"
+            text, n = re.subn(row, "", text)
+            if n != 1:
+                fail(f"{rel}: price row {k}: {v} found {n} times, expected 1")
         for rx, name in rules:
             for m in re.finditer(rx, text, flags=re.I):
                 ctx = text[max(0, m.start() - 40):m.end() + 40].replace("\n", " ")

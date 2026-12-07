@@ -6,7 +6,7 @@ Originals (never modified here):
   press/files/rikogol-logo.png           1280x362 transparent logo
   press/files/rikogol-icon-1024.png      app icon
   press/files/rikogol-*-capsule.jpg      live Steam capsules
-  press/files/rikogol-screenshot-NN.jpg  live Steam screenshots, 1920x1080
+  press/files/rikogol-screenshot-NN.jpg  live Steam screenshots, 1920x1080, NN = live store order
   assets/video/rikogol-trailer.mp4       web trailer (see encode_trailer below)
 
 Outputs: assets/img/**, assets/fonts/*.woff2, favicon.ico.
@@ -18,8 +18,9 @@ the TTF sources live in the game repo (Assets/_Game/Art/Fonts, tools/keyart/font
   python3 tools/make_assets.py --fonts DIR     # also subset fonts to woff2
   python3 tools/make_assets.py --trailer SRC   # also re-encode the trailer from SRC
 
-Trailer source: the English trailer from the Steam appdetails `movies` HLS stream
-(1080p60, 50 s), downloaded once with ffmpeg -i <hls video> -i <hls audio> -c copy.
+Trailer source: the English master of the 1.0 trailer (1080p60, 36.25 s, sha256 975497d0…0276707),
+rendered in the game repo (Logs/trailer_v11/trailer_en.mp4) and byte-identical to the first movie on the
+Steam page, "Rikogol — 1.0 Trailer".
 """
 import argparse
 import os
@@ -71,8 +72,11 @@ def logo():
         report(p, save_webp(resize(src, w), p, 88, alpha=True))
 
 
+SCREENS = 22
+
+
 def screenshots():
-    for n in range(1, 17):
+    for n in range(1, SCREENS + 1):
         src = Image.open(os.path.join(FILES, f"rikogol-screenshot-{n:02d}.jpg"))
         for w, q in ((640, 76), (960, 78), (1280, 80)):
             p = out("screens", f"rikogol-screenshot-{n:02d}-{w}.webp")
@@ -116,8 +120,8 @@ def icons():
 def poster():
     video = os.path.join(ROOT, "assets", "video", "rikogol-trailer.mp4")
     png = os.path.join(ROOT, "assets", "video", "_poster.png")
-    # 12.0 s: both full teams lined up for an 11v11 kick-off, no text card on screen.
-    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", "12.0",
+    # 2.0 s: a rainy match, named players with their flags and classic numbers, no text card on screen.
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", "2.0",
                     "-i", video, "-frames:v", "1", png], check=True)
     im = Image.open(png)
     p = os.path.join(ROOT, "assets", "video", "rikogol-trailer-poster.webp")
@@ -130,7 +134,8 @@ def poster():
 
 def encode_trailer(src):
     """H.264 High, 1280x720 at the source 60 fps, two-pass 1.7 Mb/s + AAC 128 kb/s, faststart.
-    Measured on the 50 s trailer: 11.7 MB, visually identical to the 1080p source at 1:1 crops."""
+    Measured on the 50 s trailer: 11.7 MB, visually identical to the 1080p source at 1:1 crops;
+    on the 36.25 s 1.0 trailer: 8.4 MB (8,378,923 bytes)."""
     dst = os.path.join(ROOT, "assets", "video", "rikogol-trailer.mp4")
     common = ["-vf", "scale=1280:720:flags=lanczos,fps=60", "-c:v", "libx264", "-preset", "slow",
               "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p", "-b:v", "1700k"]

@@ -19,22 +19,27 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 SITE = "https://rikogol.com"
-STORE = "https://store.steampowered.com/app/4492690/Rikogol/"
+STORE = "https://store.steampowered.com/app/4492690/Rikogol/"  # clean: display text and JSON-LD identifier
+# Every link to the store page carries Valve's UTM parameters, so the Steamworks UTM report tells the site and the
+# press kit apart. The widget iframe, the developer page and the announcements stay untagged.
+_UTM = "?utm_campaign=v100&utm_source=rikogol.com&utm_medium=web&utm_content="
+STORE_SITE = STORE + _UTM + "site"          # language pages and 404
+STORE_PRESS = STORE + _UTM + "presskit"     # press pages, fact sheets, press kit zip
 DEV = "https://store.steampowered.com/developer/denizdurusoy"
 ANN = "https://steamcommunity.com/games/4492690/announcements/detail/"
 WIDGET = "https://store.steampowered.com/widget/4492690/"
 EMAIL = "steam@rikogol.com"
 YOUTUBE = "https://www.youtube.com/@rikogolgame"
-INSTAGRAM = "https://www.instagram.com/rikogolgame/"
-HOME_LASTMOD = "2026-10-09"   # sitemap lastmod of the language pages
-PRESS_LASTMOD = "2026-10-09"  # sitemap lastmod of the press pages
+HOME_LASTMOD = "2026-12-07"   # sitemap lastmod of the language pages
+PRESS_LASTMOD = "2026-12-07"  # sitemap lastmod of the press pages
 MP4 = "/assets/video/rikogol-trailer.mp4"
 POSTER = "/assets/video/rikogol-trailer-poster.webp"
 OG_IMAGE = "/press/files/rikogol-main-capsule.jpg"
 
 HOME_ORDER = ["en", "tr", "de", "ru", "ptbr", "es", "fr"]
 PRESS_ORDER = ["en", "tr", "ptbr", "es"]
-GALLERY = [1, 2, 12, 7, 10, 6, 11, 9, 5, 4, 14, 15, 3, 13, 8, 16]
+SCREENS = 22  # press/files/rikogol-screenshot-01..22.jpg = the live Steam screenshots, in live order
+GALLERY = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 21, 22]  # home page: 20 tiles, 5 rows of 4
 # the game's languages (Steam store, 8 since v1.5); the site itself has the 7 of HOME_ORDER
 LANG_NAMES = [("en", "English"), ("tr", "Türkçe"), ("de", "Deutsch"), ("ru", "Русский"),
               ("pt-BR", "Português (Brasil)"), ("es-419", "Español (Latinoamérica)"), ("fr", "Français"),
@@ -43,6 +48,7 @@ LANG_NAMES = [("en", "English"), ("tr", "Türkçe"), ("de", "Deutsch"), ("ru", "
 # Press-page news, newest first: key -> (ISO date, Steam announcement, id of the h3 that labels the article).
 # Each content module's P["news"] holds the copy of every entry, under the same keys and in this order.
 NEWS = {
+    "v100": ("2026-12-07", ANN + "704412002724874018", "release-v100-title"),
     "v180": ("2026-10-08", ANN + "687519061335082796", "release-v180-title"),
     "v170": ("2026-10-08", ANN + "687519061335081670", "release-v170-title"),
     "v161": ("2026-10-05", ANN + "687518426922485684", "release-v161-title"),
@@ -50,7 +56,7 @@ NEWS = {
     "v150": ("2026-10-02", ANN + "687518426922484737", "release-v150-title"),
     "v14": ("2026-09-30", ANN + "687518426922483728", "release-title"),
 }
-LATEST = "v180"  # the update the home pages' "latest update" band names and links to
+LATEST = "v100"  # the update the home pages' "latest update" band names and links to
 
 CSP = ("default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self'; "
        "script-src 'self'; frame-src https://store.steampowered.com; connect-src 'self'; object-src 'none'; "
@@ -234,7 +240,7 @@ def site_header(c, nav_items, lang_items, home_href):
 </header>"""
 
 
-def site_footer(c, press_href, lang_items, affiliation_note=False):
+def site_footer(c, press_href, lang_items, store_href, affiliation_note=False):
     """affiliation_note: only pages whose body mentions the other game carry the disclaimer."""
     u = c["ui"]
     note = f'<p>{esc(u["not_affiliated"])}</p>\n' if affiliation_note else ""
@@ -254,10 +260,9 @@ def site_footer(c, press_href, lang_items, affiliation_note=False):
 <ul>
 <li><span class="footer-label">{esc(u["contact"])}</span> <a href="mailto:{EMAIL}">{EMAIL}</a></li>
 <li><a href="{press_href}">{esc(u["press"])}</a></li>
-<li><a href="{STORE}">{esc(u["store_link"])}</a></li>
+<li><a href="{esc(store_href)}">{esc(u["store_link"])}</a></li>
 <li><a href="{DEV}">{esc(u["dev_link"])}</a></li>
 <li><a href="{YOUTUBE}" rel="me" lang="en">YouTube</a></li>
-<li><a href="{INSTAGRAM}" rel="me" lang="en">Instagram</a></li>
 </ul>
 </nav>
 <nav class="footer-langs" aria-label="{esc(u["lang_label"])}">
@@ -314,7 +319,7 @@ def ld_game(c):
         "@type": "VideoGame",
         "name": "Rikogol",
         "url": SITE + c["path"],
-        "sameAs": [STORE, YOUTUBE, INSTAGRAM],
+        "sameAs": [STORE, YOUTUBE],
         "description": MODS[c["code"]].C["description"],
         "image": SITE + OG_IMAGE,
         "gamePlatform": ["PC", "Mac"],
@@ -324,6 +329,7 @@ def ld_game(c):
         "playMode": ["SinglePlayer", "MultiPlayer"],
         "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 24},
         "datePublished": "2026-09-14",
+        "softwareVersion": "1.0.0",
         "inLanguage": [hl for hl, _ in LANG_NAMES],
         "author": dev,
         "publisher": dev,
@@ -390,7 +396,7 @@ def home_page(code):
 <p class="tagline">{brandify(esc(c["hero"]["tagline"]))}</p>
 <p class="lede">{esc(c["hero"]["sub"])}</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="{STORE}"><span>{brandify(esc(u["cta"]))}</span>{icon("arrow")}</a>
+<a class="btn btn-primary" href="{esc(STORE_SITE)}"><span>{brandify(esc(u["cta"]))}</span>{icon("arrow")}</a>
 <a class="btn btn-ghost" href="#trailer" data-play-trailer>{icon("play")}<span>{esc(u["watch"])}</span></a>
 </div>
 <ul class="facts">
@@ -476,12 +482,12 @@ def home_page(code):
 <img class="finale-icon" src="/assets/img/icons/icon-192.png" width="96" height="96" alt="" loading="lazy">
 <h2 id="finale-title" class="display">{esc(fin["title"])}</h2>
 <p>{esc(fin["text"])}</p>
-<a class="btn btn-primary btn-lg" href="{STORE}"><span>{brandify(esc(u["cta"]))}</span>{icon("arrow")}</a>
+<a class="btn btn-primary btn-lg" href="{esc(STORE_SITE)}"><span>{brandify(esc(u["cta"]))}</span>{icon("arrow")}</a>
 <p class="dev-line">{dev_line}</p>
 </div>
 </section>
 </main>
-{site_footer(c, phref, lang_items, affiliation_note=True)}
+{site_footer(c, phref, lang_items, STORE_SITE, affiliation_note=True)}
 {lightbox(c)}
 </body>
 </html>
@@ -530,7 +536,7 @@ def press_page(code):
     lang_items = [(MODS[k].C, MODS[k].P["path"]) for k in PRESS_ORDER]
     nav = [(p["nav"][0], c["path"]), (p["nav"][1], "#facts"), (p["nav"][2], "#news"),
            (p["nav"][3], "#downloads"), (p["nav"][4], "#contact")]
-    links = {"email": mailto(), "store": f'<a href="{STORE}">{STORE}</a>'}
+    links = {"email": mailto(), "store": f'<a href="{esc(STORE_PRESS)}">{STORE}</a>'}
     facts = []
     for k, v in p["facts"]:
         if v == "https://rikogol.com":
@@ -550,7 +556,7 @@ def press_page(code):
             f'<span class="asset-name">{brandify(esc(p["assets"][key]))}</span>'
             f'<span class="asset-meta">{kind} · {w}×{h} · {fmt_size(href)}</span></a></li>')
     shots = []
-    for n in range(1, 17):
+    for n in range(1, SCREENS + 1):
         shots.append(
             f'<li><a href="{shot_full(n)}" target="_blank" rel="noopener">'
             f'<img src="{shot(n, 640)}" width="640" height="360" loading="lazy" decoding="async" '
@@ -567,7 +573,7 @@ def press_page(code):
 <p class="lede">{fill(p["intro"], email=mailto())}</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="{zip_href}" download>{icon("download")}<span>{esc(p["zip"].format(size=fmt_size(zip_href)))}</span></a>
-<a class="btn btn-ghost" href="{STORE}"><span>{brandify(esc(u["store_link"]))}</span>{icon("external")}</a>
+<a class="btn btn-ghost" href="{esc(STORE_PRESS)}"><span>{brandify(esc(u["store_link"]))}</span>{icon("external")}</a>
 </div>
 </div>
 </section>
@@ -618,7 +624,7 @@ def press_page(code):
 <div class="press-trailer-text">
 <p>{esc(p["trailer_text"])}</p>
 <p><a class="btn btn-ghost" href="{MP4}" download>{icon("download")}<span>{esc(p["trailer_mp4"].format(size=fmt_size(MP4)))}</span></a></p>
-<p><a class="text-link" href="{STORE}">{esc(p["trailer_steam"])}{icon("external", "icon icon-sm")}</a></p>
+<p><a class="text-link" href="{esc(STORE_PRESS)}">{esc(p["trailer_steam"])}{icon("external", "icon icon-sm")}</a></p>
 </div>
 </div>
 </div>
@@ -639,7 +645,7 @@ def press_page(code):
 </div>
 </section>
 </main>
-{site_footer(c, p["path"], lang_items)}
+{site_footer(c, p["path"], lang_items, STORE_PRESS)}
 </body>
 </html>
 """
@@ -662,7 +668,7 @@ def page_404():
 <p class="lede">There is no offside in Rikogol, but there is no page here either.</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="/"><span>Back to the home page</span>{icon("arrow")}</a>
-<a class="btn btn-ghost" href="{STORE}"><span>Rikogol on Steam</span>{icon("external")}</a>
+<a class="btn btn-ghost" href="{esc(STORE_SITE)}"><span>Rikogol on Steam</span>{icon("external")}</a>
 </div>
 <ul class="nf-langs">
 {links}
@@ -737,7 +743,7 @@ def factsheet_text(code):
     lines = [upper(c, p["factsheet_name"]), rule, ""]
     width = max(len(k) for k, _ in p["facts"]) + 2
     for k, v in p["facts"]:
-        v = v.replace("{store}", STORE).replace("{email}", EMAIL)
+        v = v.replace("{store}", STORE_PRESS).replace("{email}", EMAIL)
         lines.append(f"{k + ':':<{width}}{v}")
     lines += ["", upper(c, p["desc_title"]), "-" * 60, p["desc_short"], ""]
     lines += [x for para in p["desc_long"] for x in (para, "")]
@@ -758,7 +764,7 @@ def presskit_zip():
     for _, fname, *_ in PRESS_ASSETS:
         folder = "logo" if fname in ("rikogol-logo.png", "rikogol-icon-1024.png") else "capsules"
         files.append((f"{folder}/{fname}", "press/files/" + fname))
-    for n in range(1, 17):
+    for n in range(1, SCREENS + 1):
         files.append((f"screenshots/rikogol-screenshot-{n:02d}.jpg", f"press/files/rikogol-screenshot-{n:02d}.jpg"))
     dst = os.path.join(ROOT, "press", "files", "rikogol-presskit.zip")
     with zipfile.ZipFile(dst, "w") as z:

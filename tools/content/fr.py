@@ -27,8 +27,9 @@ C = _typo({
     "short": "FR",
     "path": "/fr/",
     "title": "Rikogol — Foot arcade à la physique réelle, en ligne entre amis",
-    "description": "Du foot arcade à la physique bien réelle, en ligne avec tes amis : du duel 1v1 au derby 11v11 avec "
-                   "un entraîneur de chaque côté. En accès anticipé sur Steam.",
+    "description": "Du foot arcade à la physique bien réelle, en ligne avec tes amis : du duel 1v1 au derby 11v11, "
+                   "une Carrière hors ligne et des ordres en temps réel comme entraîneur. Rikogol 1.0 est disponible "
+                   "sur Steam.",
     "og_image_alt": "Illustration de Rikogol : un disque rouge et un disque bleu se disputent le ballon au point central, "
                     "sous le logo Rikogol.",
     "ui": {
@@ -39,8 +40,8 @@ C = _typo({
         "cta": "Liste de souhaits ou achat sur Steam",
         "watch": "Voir la bande-annonce",
         "play": "Lancer la bande-annonce",
-        "trailer_title": "Bande-annonce de gameplay",
-        "trailer_caption": "Rikogol — Bande-annonce de gameplay (0:50) · en anglais (version française sur la page Steam)",
+        "trailer_title": "Bande-annonce 1.0",
+        "trailer_caption": "Rikogol — Bande-annonce 1.0 (0:36) · en anglais (version française sur la page Steam)",
         "video_fallback": "Ton navigateur ne peut pas lire cette vidéo.",
         "download_mp4": "Télécharger la bande-annonce (MP4)",
         "widget_title": "Rikogol sur Steam",
@@ -59,26 +60,27 @@ C = _typo({
     },
     "hero": {
         "tagline": "Du foot arcade à la physique bien réelle, en ligne avec tes amis.",
-        "sub": "Du duel 1v1 au derby 11v11 avec un entraîneur de chaque côté. "
-               "Deux commandes, zéro statistique, ni faute ni hors-jeu — juste du talent.",
-        "facts": ["Accès anticipé", "Windows et macOS", "Jusqu’à 24 joueurs", "8 langues"],
+        "sub": "Du duel 1v1 au derby 11v11 via les salons Steam. Deux commandes, ni faute ni hors-jeu. Mène un club "
+               "au sommet en Carrière hors ligne, donne tes ordres en temps réel comme entraîneur, ou affronte des "
+               "bots à deux sur un seul PC.",
+        "facts": ["1.0 — Version complète", "Windows et macOS", "Jusqu’à 24 joueurs", "8 langues"],
     },
     "band": {
         "kicker": "Disponible",
-        "title": "Jouable dès maintenant en accès anticipé",
-        "text": "Rikogol est sorti sur Steam le 14 septembre 2026. Depuis la dernière mise à jour (v1.8), jouer au "
-                "foot en ligne ne demande plus qu’une pression : Partie Rapide te fait entrer dans un salon ouvert "
-                "(si une partie y est en cours, directement sur le terrain) ou, si elle n’en trouve aucun, lance ton "
-                "propre 3v3 contre des bots et le laisse ouvert à tous ceux qui veulent le rejoindre.",
+        "title": "Rikogol 1.0 — la version complète est disponible",
+        "text": "Rikogol a quitté l’accès anticipé le 7 décembre 2026. Le même football arcade — se déplacer et "
+                "frapper, une vraie physique, aucun bonus — avec désormais une Carrière hors ligne, des ordres en "
+                "temps réel en tant qu’entraîneur, 286 joueurs nommés venus de 56 pays, chacun à un vrai poste de "
+                "football, des profils de joueur optionnels et la Ligue des Entraîneurs avec ses classements Steam.",
         "link": "Lire les notes de mise à jour",
     },
     "pitch": {
         "kicker": "Le jeu",
         "title": "Bouge. Tire. Marque.",
         "paras": [
-            "Rikogol, c’est du football arcade que tu joues en ligne avec tes amis. Deux commandes — bouger et tirer — "
-            "et un moteur physique s’occupe du reste : chaque passe, chaque rebond sur le mur, chaque tir qui frôle le "
-            "poteau et rentre. Pas de stats de joueurs, pas de dés, pas de fautes, pas de hors-jeu. Tu gagnes, tu l’as "
+            "Rikogol, c’est du football arcade que tu joues en ligne avec tes amis. Deux commandes — bouger et tirer "
+            "— et un moteur physique qui s’occupe du reste : chaque passe, chaque rebond sur le mur, chaque tir qui "
+            "frôle le poteau et rentre. Pas de fautes, pas de hors-jeu, pas de pouvoirs spéciaux. Tu gagnes, tu l’as "
             "mérité. Tu perds, tu sais exactement pourquoi.",
             "Si tu as grandi avec le foot physique vu du dessus dans un onglet de navigateur, tu sais déjà jouer. "
             "Aujourd’hui, ça vit sur Steam — avec des salons, ta liste d’amis et un terrain à 24 joueurs.",
@@ -97,7 +99,7 @@ C = _typo({
                 "règles du salon t’appartiennent : limite de buts, chrono, puissance de tir, mot de passe.",
             ],
             "stat": ["24", "joueurs dans un même match : 22 sur le terrain, un entraîneur de chaque côté"],
-            "img": 7,
+            "img": 16,
         },
         {
             "id": "head-coach",
@@ -109,7 +111,7 @@ C = _typo({
                 "ton équipe voit.",
                 "L’adversaire ne reçoit jamais tes pings ni tes flèches : l’hôte les filtre avant qu’ils ne partent.",
             ],
-            "img": 2,
+            "img": 15,
         },
         {
             "id": "bots",
@@ -124,7 +126,7 @@ C = _typo({
                 "un ami qui rejoint le salon prend aussitôt la place d’un bot, même en plein match. Les bots ne jouent "
                 "que sur le terrain : ils ne prennent jamais la place de l’entraîneur.",
             ],
-            "img": 5,
+            "img": 14,
         },
         {
             "id": "invites",
@@ -136,7 +138,7 @@ C = _typo({
                 "Jusqu’à 24 joueurs dans un match — 22 sur le terrain, un entraîneur de chaque côté",
                 "Chat de salon et chat en match",
             ],
-            "img": 3,
+            "img": 11,
         },
         {
             "id": "atmospheres",
@@ -150,7 +152,7 @@ C = _typo({
                 "le bandeau du but. L’atmosphère ne change que ton propre écran — personne ne peut faire pleuvoir sur "
                 "son adversaire.",
             ],
-            "img": 10,
+            "img": 17,
         },
     ],
     "extras_title": "Et aussi",
@@ -163,7 +165,7 @@ C = _typo({
         },
         {
             "icon": "trophy",
-            "title": "65 succès Steam",
+            "title": "73 succès Steam",
             "text": "L’entraînement à tout moment : affûte tes tirs en solo ou affronte des bots. Steam Cloud garde tes "
                     "réglages sur chaque machine.",
         },
@@ -175,24 +177,36 @@ C = _typo({
         "hint": "Sélectionne une capture pour l’agrandir.",
     },
     "alts": {
-        1: "But ! Le bandeau de but affiche le nom du buteur pendant que les confettis tombent devant une tribune pleine.",
-        2: "Coup d’envoi d’un match 11v11 pendant qu’un entraîneur choisit la formation sur le tableau tactique.",
-        3: "Le salon : deux équipes de onze au complet et les réglages de l’hôte pour le stade, la taille d’équipe, les "
-           "limites de buts et de temps, la puissance de tir, le mode entraîneur et le mot de passe.",
-        4: "Des bots, chacun avec l’étiquette BOT à côté de son nom, s’approchent du but en seconde période.",
-        5: "Un bot marque : le bandeau de but affiche son nom pendant que les confettis volent autour du filet.",
-        6: "Un duel en un contre un sous la neige.",
-        7: "Les deux équipes alignées pour le coup d’envoi d’un 11v11, tribunes pleines de supporters rouges et bleus.",
-        8: "Un 3v3 autour du rond central, en plein jour.",
-        9: "Un match de jour près de la ligne médiane, devant des tribunes remplies de supporters rouges et bleus.",
-        10: "Un match sous la pluie : les gouttes rebondissent sur la pelouse, près d’une tribune pleine.",
-        11: "Un match sous un coucher de soleil doré : un joueur file vers le but, ballon au pied.",
-        12: "Un ping de l’entraîneur et une flèche de passe sur un terrain bien rempli.",
-        13: "Le navigateur de parties, qui liste les salons ouverts avec leur stade, leur taille d’équipe, leur limite "
-            "de buts et leur durée.",
-        14: "Le bandeau de seconde période à la reprise d’un match 11v11 sous la pluie.",
-        15: "Fin du match : le bandeau de résultat annonce le vainqueur, avec le bouton de retour au salon.",
-        16: "Le menu principal (Entraînement, En ligne, Paramètres) sur fond de terrain animé.",
+        1: "Un but face à des bots nommés : le bandeau de but affiche le nom du buteur sous les confettis, avec les "
+           "cartes tactiques du Capitaine dans le coin.",
+        2: "Coup d’envoi : des joueurs nommés venus de nombreux pays, drapeau à côté du nom, alignés avec leurs "
+           "numéros classiques.",
+        3: "Deux joueurs sur un seul PC, P1 et P2, dans la même équipe face à des bots nommés.",
+        4: "L’entraîneur fait glisser un joueur vers un endroit du terrain et un menu circulaire demande « Que faire "
+           "là-bas ? » : Rester là, Demander le ballon, Tirer en une touche, Passer en une touche, Fermer l’accès, "
+           "Marquer le plus proche et d’autres encore.",
+        5: "Le Tableau tactique pendant un match de Carrière : mentalité, couloir d’attaque, construction, pression "
+           "et les 4 cartes tactiques.",
+        6: "L’écran du club en Carrière : le prochain match, l’objectif de saison et la confiance de la direction.",
+        7: "Le classement de la Division 4 en Carrière : huit clubs, avec les résultats de la journée.",
+        8: "Une fiche de joueur : 7 caractéristiques et un GÉN.",
+        9: "La Ligue des Entraîneurs : 10 adversaires, chacun avec son propre entraîneur, son style et son QI.",
+        10: "Profil du Joueur : Vitesse, Agilité, Tir et Puissance, de 1 à 5 chacune et toujours 12 au total, avec "
+            "des préréglages comme Ailier Rapide et Le Mur.",
+        11: "But ! Le bandeau de but affiche le nom du buteur pendant que les confettis tombent devant une tribune "
+            "pleine.",
+        12: "P1 et P2 attaquent ensemble sur un seul PC face à des bots.",
+        13: "Des bots, chacun avec l’étiquette BOT à côté de son nom, s’approchent du but en seconde période.",
+        14: "Un bot marque : le bandeau de but affiche son nom pendant que les confettis volent autour du filet.",
+        15: "Un ping de l’entraîneur et une flèche de passe sur un terrain bien rempli.",
+        16: "Les deux équipes alignées pour le coup d’envoi d’un 11v11, tribunes pleines de supporters rouges et "
+            "bleus.",
+        17: "Un match sous la pluie : les gouttes rebondissent sur la pelouse, près d’une tribune pleine.",
+        18: "Un duel en un contre un sous la neige.",
+        19: "Un match de jour près de la ligne médiane, devant des tribunes remplies de supporters rouges et bleus.",
+        20: "Un 3v3 autour du rond central, en plein jour.",
+        21: "Un match sous un coucher de soleil doré : un joueur file vers le but, ballon au pied.",
+        22: "Le bandeau de seconde période à la reprise d’un match 11v11 sous la pluie.",
     },
     "community": {
         "kicker": "Communauté",
@@ -204,7 +218,7 @@ C = _typo({
     },
     "finale": {
         "title": "Rendez-vous sur le terrain",
-        "text": "Rikogol est disponible en accès anticipé sur Steam pour Windows et macOS.",
+        "text": "Rikogol 1.0 est disponible sur Steam pour Windows et macOS.",
         "dev": "Rikogol est un jeu indépendant développé en Turquie par {dev}.",
     },
 })

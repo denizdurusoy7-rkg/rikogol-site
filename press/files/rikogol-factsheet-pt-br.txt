@@ -5,24 +5,27 @@ Jogo:                  Rikogol
 Desenvolvimento:       Deniz Durusoy
 Publicação:            Deniz Durusoy
 País:                  Turquia
-Lançamento:            14 de setembro de 2026 (Acesso Antecipado)
-Status:                Acesso Antecipado
-Versão atual:          v1.8.0, Atualização da Partida Rápida
+Lançamento:            7 de dezembro de 2026 (1.0); o Acesso Antecipado começou em 14 de setembro de 2026
+Status:                Lançado (1.0)
+Versão atual:          v1.0.0, Versão completa
+Preço:                 US$ 14,99
 Plataformas:           Windows, macOS (Steam)
 Jogadores:             Online de 1v1 a 11v11, até 24 pessoas por partida; Contra Bots funciona offline, também com dois jogadores no mesmo PC (co-op de sofá); suporte total a controle
 Idiomas:               Inglês, turco, alemão, russo, português (Brasil), espanhol (América Latina), francês, chinês simplificado
-Conquistas:            65 Conquistas da Steam
-Steam:                 https://store.steampowered.com/app/4492690/Rikogol/
+Conquistas:            73 Conquistas da Steam
+Steam:                 https://store.steampowered.com/app/4492690/Rikogol/?utm_campaign=v100&utm_source=rikogol.com&utm_medium=web&utm_content=presskit
 Site:                  https://rikogol.com
 Contato para imprensa: steam@rikogol.com
 
 DESCRIÇÃO
 ------------------------------------------------------------
-Futebol arcade com física de verdade, online com seus amigos. De duelos 1v1 a clássicos 11v11 com um técnico de cada lado. Dois comandos, zero estatísticas, sem faltas nem impedimento — só habilidade. Convide pela Steam e entre em campo em segundos, ou jogue já contra bots de três níveis.
+Futebol arcade com física de verdade, online com seus amigos: de duelos 1v1 a clássicos 11v11 pelas salas da Steam. Dois comandos, sem faltas nem impedimento. Leve um clube ao topo na Carreira offline, dê ordens em tempo real como técnico ou enfrente bots com um amigo no mesmo PC.
 
-O Rikogol é um jogo de futebol arcade para jogar online com os amigos. São só dois comandos — mover e chutar — e um núcleo de física cuida do resto: cada passe, cada rebote na parede, cada chute que beija a trave e entra. Não há estatísticas de jogador, rolagem de dados, faltas nem impedimento.
+O Rikogol é um jogo de futebol arcade para jogar online com os amigos. São só dois comandos — mover e chutar — e um núcleo de física cuida do resto: cada passe, cada rebote na parede, cada chute que beija a trave e entra. Não há faltas, impedimento nem power-ups.
 
 As partidas vão de duelos um contra um numa quadra minúscula a clássicos 11v11 num estádio lotado, com até 24 pessoas por partida. O toque único do jogo é o técnico: um jogador de cada time pode sair de campo, trocar o esquema tático no meio da partida e orientar o time com pings e setas que só o próprio time enxerga.
+
+A versão 1.0 traz a Carreira, um modo offline: 4 divisões de 8 clubes, começando lá embaixo, em que cada partida é uma partida de verdade de Rikogol, em 5v5, com o próprio elenco, para comandar da beira do campo, jogar pessoalmente ou ir direto ao resultado rápido. O técnico agora dá ordens em tempo real a cada jogador e define as táticas do time na Prancheta Tática; os bots são 286 jogadores com nome próprio, de 56 países, cada um na sua posição e com o seu número clássico; os atributos opcionais do jogador definem Velocidade, Agilidade, Chute e Força; e a Liga dos Técnicos vem com 3 classificações da Steam.
 
 Os amigos entram direto pela lista de amigos da Steam, e as partidas rodam pelo Steam Relay, sem abrir portas nem criar conta extra. Se a sala não encher, Treino › Contra Bots oferece uma partida de verdade contra bots nas dificuldades Fácil, Média ou Difícil, até offline.
 
@@ -30,16 +33,19 @@ PRINCIPAIS RECURSOS
 ------------------------------------------------------------
 - Futebol arcade com física de verdade e dois comandos: mover e chutar
 - De duelos 1v1 a clássicos 11v11, até 24 pessoas por partida
-- Papel de técnico: esquemas táticos, pings e setas que só o seu time vê
+- Carreira: modo offline com 4 divisões de 8 clubes, copa, transferências e diretoria exigente
+- Técnico: ordens em tempo real, Prancheta Tática, pings e setas que só o seu time vê
+- 286 jogadores com nome próprio de 56 países, cada um com 7 atributos e o seu número clássico
+- Atributos opcionais do jogador e a Liga dos Técnicos com 3 classificações da Steam
 - Bots em três níveis, offline no Treino e preenchendo vagas nas salas online
 - Convites da Steam, navegador de partidas, lobby e chat na partida via Steam Relay
 - Cinco atmosferas, quatro estádios e uma torcida que cresce com o número de jogadores
 - Paletas para daltônicos, modo de alto contraste e comandos remapeáveis
-- 65 Conquistas da Steam, Steam Cloud e 8 idiomas
+- 73 Conquistas da Steam, Steam Cloud e 8 idiomas
 
 QUEM FAZ O RIKOGOL
 ------------------------------------------------------------
-Rikogol é um projeto de uma pessoa só: é desenvolvido e publicado de forma independente por Deniz Durusoy, na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e vem recebendo atualizações frequentes desde então.
+Rikogol é um projeto de uma pessoa só: é desenvolvido e publicado de forma independente por Deniz Durusoy, na Turquia. O jogo chegou à Steam em Acesso Antecipado em 14 de setembro de 2026 e saiu do Acesso Antecipado com a versão 1.0 em 7 de dezembro de 2026.
 
 Kit de imprensa: https://rikogol.com/pt-br/press/
 Deniz Durusoy na Steam: https://store.steampowered.com/developer/denizdurusoy

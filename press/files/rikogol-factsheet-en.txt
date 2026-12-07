@@ -5,24 +5,27 @@ Game:            Rikogol
 Developer:       Deniz Durusoy
 Publisher:       Deniz Durusoy
 Based in:        Turkey
-Release date:    September 14, 2026 (Early Access)
-Status:          Early Access
-Current version: v1.8.0, the Quick Match Update
+Release date:    December 7, 2026 (1.0); Early Access began on September 14, 2026
+Status:          Released (1.0)
+Current version: v1.0.0, the Full Release
+Price:           US$14.99
 Platforms:       Windows, macOS (Steam)
 Players:         1v1 to 11v11 online, up to 24 people per match; Versus Bots works offline, also with two players on one PC (couch co-op); full controller support
 Languages:       English, Turkish, German, Russian, Portuguese (Brazil), Spanish (Latin America), French, Simplified Chinese
-Achievements:    65 Steam Achievements
-Steam:           https://store.steampowered.com/app/4492690/Rikogol/
+Achievements:    73 Steam Achievements
+Steam:           https://store.steampowered.com/app/4492690/Rikogol/?utm_campaign=v100&utm_source=rikogol.com&utm_medium=web&utm_content=presskit
 Website:         https://rikogol.com
 Press contact:   steam@rikogol.com
 
 DESCRIPTION
 ------------------------------------------------------------
-Arcade football with real physics, online with your friends. From 1v1 duels to 11v11 derbies with a Head Coach on each side. Two controls, zero stats, no fouls, no offside — just skill. Invite through Steam and you are on the pitch in seconds. Friends offline? Take on bots at three levels.
+Arcade football with real physics, online with your friends: from 1v1 duels to 11v11 derbies through Steam lobbies. Two controls, no fouls, no offside. Take a club to the top in an offline Career, give orders in real time as Head Coach, or take on bots with a friend on one PC.
 
-Rikogol is arcade football you play online with your friends. Two controls — move and kick — and a physics core that does the rest: every pass, every bounce off the wall, every shot that kisses the post and goes in. There are no player stats, no dice rolls, no fouls and no offside.
+Rikogol is arcade football you play online with your friends. Two controls — move and kick — and a physics core that does the rest: every pass, every bounce off the wall, every shot that kisses the post and goes in. There are no fouls, no offside and no power-ups.
 
 Matches run from one-on-one duels on a tiny pitch to 11v11 derbies in a packed stadium, with up to 24 people in one match. Rikogol’s own twist is the Head Coach: one player per team can leave the pitch, switch the formation mid-match and guide the team with pings and arrows that only their own side can see.
+
+Version 1.0 adds Career, an offline mode: 4 divisions of 8 clubs, starting at the bottom, where every match is a real 5v5 Rikogol match with the player’s own squad, coached from the touchline, played in person or taken as a quick result. The Head Coach now gives individual players orders in real time and sets the team’s tactics on the Tactics Board; the bots are 286 named players from 56 countries, each playing their position in a classic number; optional player builds set Speed, Agility, Shot and Power; and the Head Coach League comes with 3 Steam leaderboards.
 
 Friends join straight from the Steam friends list, and matches run over Steam’s relay network with no port forwarding and no extra account. With no full lobby, Training › Versus Bots offers a real match against Easy, Medium or Hard bots, even offline.
 
@@ -30,16 +33,19 @@ KEY FEATURES
 ------------------------------------------------------------
 - Arcade physics football with two controls: move and kick
 - 1v1 duels to 11v11 derbies, up to 24 people in one match
-- Head Coach role: formations, pings and arrows only your own team can see
+- Career: an offline mode with 4 divisions of 8 clubs, a cup, transfers and a board to answer to
+- Head Coach: real-time orders, a Tactics Board, and pings and arrows only your own team can see
+- 286 named players from 56 countries, each with 7 attributes and a classic number
+- Optional player builds and the Head Coach League with 3 Steam leaderboards
 - Bots at three levels, offline in Training and as seat-fillers in online rooms
 - Steam invites, match browser, lobby and in-match chat over Steam Relay
 - Five atmospheres, four stadiums and stands that fill up with more players
 - Colour-blind team palettes, high-contrast mode, rebindable controls
-- 65 Steam Achievements, Steam Cloud, 8 languages
+- 73 Steam Achievements, Steam Cloud, 8 languages
 
 ABOUT THE DEVELOPER
 ------------------------------------------------------------
-Rikogol is a one-person project: it is developed and published by Deniz Durusoy, an independent developer based in Turkey. The game launched in Early Access on Steam on September 14, 2026, and has been updated regularly since.
+Rikogol is a one-person project: it is developed and published by Deniz Durusoy, an independent developer based in Turkey. The game launched in Early Access on Steam on September 14, 2026, and left Early Access with version 1.0 on December 7, 2026.
 
 Press kit: https://rikogol.com/press/
 Deniz Durusoy on Steam: https://store.steampowered.com/developer/denizdurusoy

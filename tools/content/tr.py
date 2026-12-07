@@ -10,8 +10,8 @@ C = {
     "short": "TR",
     "path": "/tr/",
     "title": "Rikogol — Gerçek fizikli arcade futbol, arkadaşlarınla online",
-    "description": "Gerçek fizikli arcade futbol, arkadaşlarınla online: 1v1 düellodan, iki tarafta birer teknik "
-                   "direktörün olduğu 11v11 derbiye. Steam'de Erken Erişimde.",
+    "description": "Gerçek fizikli arcade futbol, arkadaşlarınla online: 1v1 düellodan 11v11 derbiye, çevrimdışı "
+                   "Kariyer ve teknik direktör olarak gerçek zamanlı talimatlar. Rikogol 1.0 Steam'de yayında.",
     "og_image_alt": "Rikogol ana görseli: Rikogol logosunun altında, orta noktada topla buluşan kırmızı ve mavi diskler.",
     "ui": {
         "skip": "İçeriğe geç",
@@ -21,8 +21,8 @@ C = {
         "cta": "Steam'de istek listene ekle ya da satın al",
         "watch": "Fragmanı izle",
         "play": "Fragmanı oynat",
-        "trailer_title": "Oynanış fragmanı",
-        "trailer_caption": "Rikogol — Oynanış Fragmanı (0:50) · İngilizce sürüm; Türkçesi Steam sayfasında",
+        "trailer_title": "1.0 fragmanı",
+        "trailer_caption": "Rikogol — 1.0 Fragmanı (0:36) · İngilizce sürüm; Türkçesi Steam sayfasında",
         "video_fallback": "Tarayıcın bu videoyu oynatamıyor.",
         "download_mp4": "Fragmanı indir (MP4)",
         "widget_title": "Steam'de Rikogol",
@@ -41,26 +41,27 @@ C = {
     },
     "hero": {
         "tagline": "Gerçek fizikli arcade futbol, arkadaşlarınla online.",
-        "sub": "1v1 düellodan, iki tarafta birer teknik direktörün olduğu 11v11 derbiye. "
-               "İki tuş, sıfır istatistik, faul yok, ofsayt yok — sadece yetenek.",
-        "facts": ["Erken Erişim", "Windows ve macOS", "24 oyuncuya kadar", "8 dil"],
+        "sub": "Steam lobileriyle 1v1 düellodan 11v11 derbiye. İki tuş, faul yok, ofsayt yok. Çevrimdışı Kariyer'de "
+               "bir kulübü zirveye taşı, teknik direktör olarak gerçek zamanlı talimat ver ya da tek bilgisayarda "
+               "bir arkadaşınla botlara karşı oyna.",
+        "facts": ["1.0 — Tam Sürüm", "Windows ve macOS", "24 oyuncuya kadar", "8 dil"],
     },
     "band": {
         "kicker": "Yayında",
-        "title": "Şimdi Erken Erişimde",
-        "text": "Rikogol, 14 Eylül 2026'da Steam'de çıktı. Son güncelleme v1.8 Hızlı Maç Güncellemesi ile çevrimiçi "
-                "futbol artık tek tuş uzağında: Hızlı Maç seni açık bir odaya götürür (maç sürüyorsa doğrudan sahaya "
-                "çıkarsın) ya da oda bulamazsa botlara karşı kendi 3v3 maçını başlatır ve onu katılmak isteyen "
-                "herkese açık tutar.",
+        "title": "Rikogol 1.0 — Tam Sürüm yayında",
+        "text": "Rikogol, 7 Aralık 2026'da Erken Erişim'den çıktı. Aynı arcade futbol — yalnızca hareket ve vuruş, "
+                "gerçek fizik, güçlendirme yok — ama artık çevrimdışı Kariyer, teknik direktör olarak gerçek zamanlı "
+                "talimatlar, 56 ülkeden, doğru futbol mevkilerinde oynayan isimli 286 oyuncu, isteğe bağlı oyuncu "
+                "yapıları ve Steam liderlik tablolarıyla Teknik Direktör Ligi de var.",
         "link": "Güncelleme notlarını oku",
     },
     "pitch": {
         "kicker": "Oyun",
         "title": "Hareket et. Vur. Gol!",
         "paras": [
-            "Rikogol, arkadaşlarınla online oynadığın arcade futbol. İki tuş yeter — hareket ve şut; gerisini fizik "
-            "halleder: her pas, duvardan seken her top, direği yalayıp ağlara giden her şut. Oyuncu istatistiği yok, "
-            "zar yok, faul yok, ofsayt yok. Kazanırsan hak etmişsindir. Kaybedersen nedenini çok iyi bilirsin.",
+            "Rikogol, arkadaşlarınla online oynadığın arcade futbol. İki tuş yeter — hareket ve vuruş; gerisini "
+            "fizik halleder: her pas, duvardan seken her top, direği yalayıp ağlara giden her şut. Faul yok, ofsayt "
+            "yok, güçlendirme yok. Kazanırsan hak etmişsindir. Kaybedersen nedenini çok iyi bilirsin.",
             "Tarayıcı sekmesinde kuşbakışı fizik futboluyla büyüdüysen oynamayı zaten biliyorsun. Artık Steam'de — "
             "lobileriyle, arkadaş listenle ve 24 kişilik sahasıyla.",
         ],
@@ -78,7 +79,7 @@ C = {
                 "limiti, süre, şut gücü, şifre.",
             ],
             "stat": ["24", "kişiye kadar aynı maçta: sahada 22 oyuncu, iki tarafta birer teknik direktör"],
-            "img": 7,
+            "img": 16,
         },
         {
             "id": "head-coach",
@@ -89,7 +90,7 @@ C = {
                 "çimlere ping at — pas ver, öne çık, geri çekil — ve yalnızca kendi takımının gördüğü oklar çiz.",
                 "Rakip bunları asla almaz: host onları daha yola çıkmadan ayıklar.",
             ],
-            "img": 2,
+            "img": 15,
         },
         {
             "id": "bots",
@@ -103,7 +104,7 @@ C = {
                 "katılan bir arkadaşın, maç sürerken bile bir botun koltuğunu anında devralır. Botlar yalnızca sahada "
                 "oynar: teknik direktör koltuğuna asla oturmazlar.",
             ],
-            "img": 5,
+            "img": 14,
         },
         {
             "id": "invites",
@@ -115,7 +116,7 @@ C = {
                 "Tek maçta 24 kişiye kadar — sahada 22 oyuncu, iki tarafta birer teknik direktör",
                 "Lobi ve maç içi sohbet",
             ],
-            "img": 3,
+            "img": 11,
         },
         {
             "id": "atmospheres",
@@ -127,7 +128,7 @@ C = {
                 "Sahadaki her oyuncunun adı ve forma numarası görünür, golü atanın adı da gol bandına düşer. Atmosfer "
                 "yalnız senin ekranını değiştirir — kimse rakibine yağmur yağdıramaz.",
             ],
-            "img": 10,
+            "img": 17,
         },
     ],
     "extras_title": "Ve dahası",
@@ -140,7 +141,7 @@ C = {
         },
         {
             "icon": "trophy",
-            "title": "65 Steam Başarımı",
+            "title": "73 Steam Başarımı",
             "text": "Antrenman her an açık: tek başına şut çalış ya da botlara karşı oyna. Steam Bulut sayesinde ayarların "
                     "her bilgisayarda aynı kalır.",
         },
@@ -152,23 +153,32 @@ C = {
         "hint": "Büyütmek için bir ekran görüntüsü seç.",
     },
     "alts": {
-        1: "Gol! Gol bandı golü atanın adını gösterirken dolu tribünün önünde konfeti yağıyor.",
-        2: "11v11 bir maçta başlama vuruşu; teknik direktör «Diziliş Seç» panosundan bir diziliş seçiyor.",
-        3: "Lobi: on birer kişilik iki dolu takım ve stadyum, takım boyu, skor ve süre limiti, şut gücü, teknik "
-           "direktör modu ve şifre için host ayarları.",
-        4: "Adlarının yanında BOT etiketi taşıyan botlar ikinci yarıda kaleye yükleniyor.",
-        5: "Bot gol atıyor: gol bandı botun adını gösterirken filelerin çevresinde konfeti uçuşuyor.",
-        6: "Kar atmosferinde bire bir düello.",
-        7: "11v11 başlama vuruşu için dizilen iki takım; tribünler kırmızı ve mavi taraftarlarla dolu.",
-        8: "Gündüz atmosferinde orta yuvarlak çevresinde 3v3 bir maç.",
-        9: "Kırmızı ve mavi taraftarlarla dolu tribünlerin önünde, orta çizgi yakınında bir gündüz maçı.",
-        10: "Yağmur atmosferinde bir maç; kalabalık tribünün yanında yağmur damlaları sahaya sıçrıyor.",
-        11: "Altın sarısı gün batımı atmosferinde kaleye doğru top süren bir oyuncu.",
-        12: "Kalabalık bir maçta sahada teknik direktör pingi ve pas oku.",
-        13: "Maç tarayıcısı: açık odalar stadyum, takım boyu, skor limiti ve süreyle listeleniyor.",
-        14: "Yağmur altındaki 11v11 maçta ikinci yarı başlarken ekrana gelen bant.",
-        15: "Maç sonu: sonuç bandı kazananı duyuruyor, altında lobiye dönüş düğmesi var.",
-        16: "Canlı bir sahanın üzerinde Antrenman, Çevrimiçi ve Ayarlar seçenekleriyle ana menü.",
+        1: "İsimli botlara karşı bir maçta gol: konfeti yağarken gol bandı golü atanın adını gösteriyor; köşede "
+           "Kaptan'ın taktik kartları duruyor.",
+        2: "Başlama vuruşu: adlarının yanında bayrakları olan, farklı ülkelerden isimli oyuncular klasik "
+           "numaralarıyla diziliyor.",
+        3: "Tek bilgisayarda iki oyuncu, P1 ve P2, isimli botlara karşı aynı takımda oynuyor.",
+        4: "Teknik direktör bir oyuncuyu bir noktaya sürüklüyor, açılan halka «Orada ne yapsın?» diye soruyor: Orada "
+           "bekle, Topu iste, Gelince şut, Gelince pas, Önünü kes, Adam tut ve dahası.",
+        5: "Bir Kariyer maçında Taktik Tahtası: zihniyet, hücum yönü, oyun kurma, baskı ve 4 taktik kartı.",
+        6: "Kariyer'de kulüp ekranı: sıradaki maç, sezon hedefi ve yönetimin güveni.",
+        7: "Kariyer'de 4. Lig puan tablosu: sekiz kulüp ve yanında haftanın sonuçları.",
+        8: "Bir oyuncu kartı: 7 özellik ve bir GEN değeri.",
+        9: "Teknik Direktör Ligi: her birinin kendi teknik direktörü, oyun tarzı ve futbol aklı olan 10 rakip.",
+        10: "Oyuncu Yapısı: her biri 1 ile 5 arasında olan ve toplamı her zaman 12 eden Hız, Çeviklik, Şut ve Güç; "
+            "altında Hızlı kanat ve Duvar gibi hazır şablonlar.",
+        11: "Gol! Gol bandı golü atanın adını gösterirken dolu tribünün önünde konfeti yağıyor.",
+        12: "Tek bilgisayarda P1 ve P2 botlara karşı birlikte hücuma çıkıyor.",
+        13: "Adlarının yanında BOT etiketi taşıyan botlar ikinci yarıda kaleye yükleniyor.",
+        14: "Bot gol atıyor: gol bandı botun adını gösterirken filelerin çevresinde konfeti uçuşuyor.",
+        15: "Kalabalık bir maçta sahada teknik direktör pingi ve pas oku.",
+        16: "11v11 başlama vuruşu için dizilen iki takım; tribünler kırmızı ve mavi taraftarlarla dolu.",
+        17: "Yağmur atmosferinde bir maç; kalabalık tribünün yanında yağmur damlaları sahaya sıçrıyor.",
+        18: "Kar atmosferinde bire bir düello.",
+        19: "Kırmızı ve mavi taraftarlarla dolu tribünlerin önünde, orta çizgi yakınında bir gündüz maçı.",
+        20: "Gündüz atmosferinde orta yuvarlak çevresinde 3v3 bir maç.",
+        21: "Altın sarısı gün batımı atmosferinde kaleye doğru top süren bir oyuncu.",
+        22: "Yağmur altındaki 11v11 maçta ikinci yarı başlarken ekrana gelen bant.",
     },
     "community": {
         "kicker": "Topluluk",
@@ -180,7 +190,7 @@ C = {
     },
     "finale": {
         "title": "Sahada görüşürüz",
-        "text": "Rikogol, Windows ve macOS için Steam'de Erken Erişimde.",
+        "text": "Rikogol 1.0, Windows ve macOS için Steam'de yayında.",
         "dev": "Rikogol, Türkiye'den bağımsız geliştirici {dev} tarafından yapılıyor.",
     },
 }
@@ -188,8 +198,8 @@ C = {
 P = {
     "path": "/tr/press/",
     "title": "Rikogol basın kiti — künye, haberler, logolar ve görseller",
-    "description": "Rikogol basın kiti: künye, v1.8 Hızlı Maç Güncellemesi haberi, logolar, ana görseller, ekran "
-                   "görüntüleri ve fragman. Gerçek fizikli arcade futbol, Steam'de Erken Erişimde.",
+    "description": "Rikogol basın kiti: künye, 1.0 çıkış haberi, logolar, ana görseller, ekran görüntüleri ve "
+                   "fragman. Gerçek fizikli arcade futbol, Steam'de yayında.",
     "nav": ["Oyun", "Künye", "Haberler", "İndir", "İletişim"],
     "h1": "Basın kiti",
     "intro": "Rikogol hakkında yazmak için gereken her şey burada: temel bilgiler, tanıtım metni, son haber, logolar, "
@@ -202,30 +212,38 @@ P = {
         ("Geliştirici", "Deniz Durusoy"),
         ("Yayıncı", "Deniz Durusoy"),
         ("Konum", "Türkiye"),
-        ("Çıkış tarihi", "14 Eylül 2026 (Erken Erişim)"),
-        ("Durum", "Erken Erişim"),
-        ("Güncel sürüm", "v1.8.0, Hızlı Maç Güncellemesi"),
+        ("Çıkış tarihi", "7 Aralık 2026 (1.0); Erken Erişim 14 Eylül 2026'da başladı"),
+        ("Durum", "Yayında (1.0)"),
+        ("Güncel sürüm", "v1.0.0, Tam Sürüm"),
+        ("Fiyat", "14,99 ABD doları"),
         ("Platformlar", "Windows, macOS (Steam)"),
         ("Oyuncular", "Online 1v1'den 11v11'e, maç başına 24 kişiye kadar; Botlara Karşı çevrimdışı da oynanır, "
                       "tek PC'de iki oyuncuyla da; tam kontrolcü desteği"),
         ("Diller", "İngilizce, Türkçe, Almanca, Rusça, Brezilya Portekizcesi, Latin Amerika İspanyolcası, "
                    "Fransızca, Basitleştirilmiş Çince"),
-        ("Başarımlar", "65 Steam Başarımı"),
+        ("Başarımlar", "73 Steam Başarımı"),
         ("Steam", "{store}"),
         ("Web sitesi", "https://rikogol.com"),
         ("Basın iletişimi", "{email}"),
     ],
     "desc_title": "Tanıtım",
-    "desc_short": "Gerçek fizikli arcade futbol, arkadaşlarınla online. 1v1 düellodan, iki tarafta birer teknik "
-                  "direktörün olduğu 11v11 derbiye. İki tuş, sıfır istatistik, faul yok, ofsayt yok — sadece yetenek. "
-                  "Steam'den davet et, saniyeler içinde sahadasın. Kimse yoksa üç seviyede botlara karşı hemen oyna.",
+    "desc_short": "Gerçek fizikli arcade futbol, arkadaşlarınla online: Steam lobileriyle 1v1 düellodan 11v11 "
+                  "derbiye. İki tuş, faul yok, ofsayt yok. Çevrimdışı Kariyer'de bir kulübü zirveye taşı, teknik "
+                  "direktör olarak gerçek zamanlı talimat ver ya da tek bilgisayarda bir arkadaşınla botlara karşı "
+                  "oyna.",
     "desc_long": [
         "Rikogol, arkadaşlarla online oynanan bir arcade futbol oyunu. İki tuş yeterli — hareket ve şut; gerisini "
-        "fizik motoru hallediyor: her pas, duvardan seken her top, direği yalayıp ağlara giden her şut. Oyunda oyuncu "
-        "istatistiği, zar, faul ve ofsayt yok.",
+        "fizik motoru hallediyor: her pas, duvardan seken her top, direği yalayıp ağlara giden her şut. Oyunda faul, "
+        "ofsayt ve güçlendirme yok.",
         "Maçlar küçük sahadaki bire bir düellolardan dolu stadyumlardaki 11v11 derbilere kadar uzanıyor; tek maçta 24 "
         "kişiye kadar yer var. Oyunun kendine has dokunuşu teknik direktör: her takımdan bir oyuncu sahadan çıkıp maç "
         "içinde dizilişi değiştirebiliyor, takımını yalnızca kendi tarafının gördüğü ping ve oklarla yönlendirebiliyor.",
+        "1.0 sürümüyle gelen Kariyer çevrimdışı bir mod: 8'er kulüplü 4 lig var ve en alttan başlanıyor; her maç "
+        "kendi kadroyla oynanan gerçek bir 5v5 Rikogol maçı ve her maç için kenardan yönetmek, bizzat oynamak ya da "
+        "hızlı sonuç almak arasında seçim yapılıyor. Teknik direktör artık oyunculara maç oynanırken gerçek zamanlı "
+        "talimatlar veriyor ve takımın taktiklerini Taktik Tahtası'ndan belirliyor; botlar 56 ülkeden, klasik "
+        "numaralarıyla kendi pozisyonlarında oynayan isimli 286 oyuncu; isteğe bağlı oyuncu yapıları Hız, Çeviklik, "
+        "Şut ve Güç değerlerini belirliyor; Teknik Direktör Ligi de 3 Steam liderlik tablosuyla geliyor.",
         "Arkadaşlar doğrudan Steam arkadaş listesinden katılıyor; maçlar Steam Relay üzerinden, port açmaya ve ekstra "
         "hesaba gerek kalmadan oynanıyor. Lobi dolmadığında Antrenman › Botlara Karşı modunda Kolay, Orta ya da Zor "
         "botlarla, çevrimdışıyken bile gerçek bir maç oynanabiliyor.",
@@ -234,17 +252,48 @@ P = {
     "features": [
         "İki tuşla gerçek fizikli arcade futbol: hareket ve şut",
         "1v1 düellodan 11v11 derbiye, tek maçta 24 kişiye kadar",
-        "Teknik direktör rolü: diziliş, yalnızca kendi takımının gördüğü ping ve oklar",
+        "Kariyer: 8'er kulüplü 4 lig, kupa, transferler ve hesap soran yönetimle çevrimdışı mod",
+        "Teknik direktör: gerçek zamanlı talimatlar, Taktik Tahtası, yalnızca kendi takımının gördüğü ping ve oklar",
+        "56 ülkeden isimli 286 oyuncu; her birinin 7 özelliği ve klasik bir numarası var",
+        "İsteğe bağlı oyuncu yapıları ve 3 Steam liderlik tablosuyla Teknik Direktör Ligi",
         "Üç seviyede botlar: Antrenman'da çevrimdışı, online odalarda boş koltukları doldurmak için",
         "Steam daveti, maç tarayıcısı, lobi ve maç içi sohbet; altyapıda Steam Relay",
         "Beş atmosfer, dört stadyum ve kadrolar büyüdükçe dolan tribünler",
         "Renk körlüğüne uygun takım paletleri, yüksek kontrast modu, yeniden atanabilir kontroller",
-        "65 Steam Başarımı, Steam Bulut, 8 dil",
+        "73 Steam Başarımı, Steam Bulut, 8 dil",
     ],
     "news_title": "Son haberler",
     "news_read": "Güncelleme notlarının tamamını Steam'de okuyun",
     # en yenisi en üstte; her anahtarın tarihi, Steam bağlantısı ve öğe kimliği NEWS'te (tools/build.py)
     "news": [
+        {
+            "key": "v100",
+            "date": "7 Aralık 2026",
+            "headline": "Rikogol 1.0 çıktı: Kariyer, Teknik Direktör 2.0 ve isimli 286 oyuncu",
+            "standfirst": "1.0 geldi: kupa, transfer ve hesap soran yönetimle çevrimdışı Kariyer; teknik direktör "
+                          "olarak anlık talimatlar; doğru mevkilerde isimli 286 oyuncu ve Teknik Direktör Ligi.",
+            "paras": [
+                "Kariyer, ana menüdeki yeni çevrimdışı mod: 8'er kulüplü 4 lig var; oyuncu 4. Lig'den bir kulüp "
+                "seçip onu zirveye taşımaya çalışıyor. Her sezon ilk 2 üst lige çıkıyor, son 2 alt lige düşüyor; lig "
+                "haftaları arasında 32 kulübün tamamının katıldığı bir kupa oynanıyor ve her maç kendi kadroyla 5'e "
+                "5 oynanan gerçek bir Rikogol maçı: kenardan yönetilebiliyor, bizzat oynanabiliyor ya da hızlı sonuç "
+                "alınabiliyor. Maçların çevresinde bilet gelirleri, sezon sponsoru, maaşlar, transferler, stadyum ve "
+                "antrenman tesisi yatırımları ve sezon hedefi koyan, güveni tükenirse teknik direktörün görevine son "
+                "veren bir Yönetim var.",
+                "Teknik direktör artık maçı oynanırken yönetiyor: oyunculardan biri bir noktaya sürüklendiğinde "
+                "açılan halka «Orada ne yapsın?» diye soruyor; Taktik Tahtası da takımın zihniyetini, hücum yönünü, "
+                "oyun kurma biçimini ve baskısını belirliyor. Botlar artık 56 ülkeden isimli 286 oyuncu: her birinin "
+                "7 özelliği ve bir GEN değeri var, hepsi de klasik numaralarıyla kendi pozisyonlarında oynuyor. "
+                "Oyuncu Yapısı ekranında Hız, Çeviklik, Şut ve Güç değerlerinin toplamı her zaman 12 ve varsayılan "
+                "3-3-3-3 ile Rikogol tam olarak hep oynandığı gibi oynanıyor; Teknik Direktör Ligi'nde ise 10 "
+                "rakibinin her biriyle tam olarak aynı güçteki bir takım yönetiliyor ve sonuçlar 3 Steam liderlik "
+                "tablosuna yansıyor.",
+                "Rikogol artık Erken Erişim'den çıktı ve mağaza sayfasında verilen söz tutuldu: “Erken Erişim "
+                "sırasında satın alan herkes tam sürüme ek ücret ödemeden sahip olur.” Online oyunda 1.0 sürümündeki "
+                "oyuncular, önceki sürümlerdeki oyuncuların bulunduğu odalara katılamıyor; Steam oyunu normalde "
+                "kendiliğinden güncelliyor.",
+            ],
+        },
         {
             "key": "v180",
             "date": "8 Ekim 2026",
@@ -368,15 +417,16 @@ P = {
         "keyart": "Logosuz ana görsel",
     },
     "screens_title": "Ekran görüntüleri",
-    "screens_note": "16 ekran görüntüsü, 1920×1080 JPG. Tam boyutta açmak için birini seçin.",
+    "screens_note": "22 ekran görüntüsü, 1920×1080 JPG. Tam boyutta açmak için birini seçin.",
     "trailer_title": "Fragman",
-    "trailer_text": "Oynanış fragmanı, 0:50, İngilizce sürüm. Türkçe sürüm Steam sayfasında.",
+    "trailer_text": "1.0 fragmanı, 0:36, İngilizce sürüm. Türkçe sürüm Steam sayfasında.",
     "trailer_mp4": "MP4 indir (1280×720, {size})",
     "trailer_steam": "Steam sayfasında izleyin",
     "dev_title": "Geliştirici hakkında",
     "dev_text": [
-        "Rikogol tek kişilik bir yapım: Türkiye'den bağımsız yapımcı Deniz Durusoy tarafından geliştirilip yayımlanıyor. Oyun 14 Eylül "
-        "2026'da Steam'de Erken Erişime çıktı ve o günden beri düzenli olarak güncelleniyor.",
+        "Rikogol tek kişilik bir yapım: Türkiye'den bağımsız yapımcı Deniz Durusoy tarafından geliştirilip "
+        "yayımlanıyor. Oyun 14 Eylül 2026'da Steam'de Erken Erişime çıktı ve 7 Aralık 2026'da 1.0 sürümüyle Erken "
+        "Erişim'den ayrıldı.",
     ],
     "dev_link": "Steam'deki geliştirici sayfası",
     "contact_title": "İletişim",

@@ -10,8 +10,8 @@ C = {
     "short": "EN",
     "path": "/",
     "title": "Rikogol — Arcade physics football online with friends",
-    "description": "Arcade football with real physics, online with your friends: 1v1 duels to 11v11 derbies "
-                   "with a Head Coach on each side. In Early Access on Steam.",
+    "description": "Arcade football with real physics, online with your friends: from 1v1 duels to 11v11 derbies, an "
+                   "offline Career and real-time orders as Head Coach. Rikogol 1.0 is out now on Steam.",
     "og_image_alt": "Rikogol key art: a red disc and a blue disc meet the ball at the centre spot, under the Rikogol logo.",
     "ui": {
         "skip": "Skip to content",
@@ -22,8 +22,8 @@ C = {
         "cta": "Wishlist or buy on Steam",
         "watch": "Watch the trailer",
         "play": "Play the trailer",
-        "trailer_title": "Gameplay trailer",
-        "trailer_caption": "Rikogol — Gameplay Trailer (0:50)",
+        "trailer_title": "1.0 trailer",
+        "trailer_caption": "Rikogol — 1.0 Trailer (0:36)",
         "video_fallback": "Your browser can’t play this video.",
         "download_mp4": "Download the trailer (MP4)",
         "widget_title": "Rikogol on Steam",
@@ -42,27 +42,28 @@ C = {
     },
     "hero": {
         "tagline": "Arcade football with real physics, online with your friends.",
-        "sub": "From 1v1 duels to 11v11 derbies with a Head Coach on each side. "
-               "Two controls, zero stats, no fouls, no offside — just skill.",
-        "facts": ["Early Access", "Windows & macOS", "Up to 24 players", "8 languages"],
+        "sub": "From 1v1 duels to 11v11 derbies through Steam lobbies. Two controls, no fouls, no offside. Take a "
+               "club to the top in an offline Career, give orders in real time as Head Coach, or take on bots with a "
+               "friend on one PC.",
+        "facts": ["1.0 — Full Release", "Windows & macOS", "Up to 24 players", "8 languages"],
     },
     "band": {
         "kicker": "Out now",
-        "title": "Available now in Early Access",
-        "text": "Rikogol launched on Steam on September 14, 2026. With the latest update, the v1.8 Quick Match Update, "
-                "online football is one press away: Quick Match puts you into an open room (straight onto the pitch "
-                "if a match is running) or, if it finds none, starts your own 3v3 against bots and keeps it open for "
-                "anyone who wants to join.",
+        "title": "Rikogol 1.0 — the Full Release is out now",
+        "text": "Rikogol left Early Access on December 7, 2026. The same arcade football — two controls, real "
+                "physics, no power-ups — now with an offline Career, real-time orders as Head Coach, 286 named "
+                "players from 56 countries in proper football positions, optional player builds and the Head Coach "
+                "League with Steam leaderboards.",
         "link": "Read the update notes",
     },
     "pitch": {
         "kicker": "The game",
         "title": "Move. Kick. Score.",
         "paras": [
-            "Rikogol is arcade football you play online with your friends. Two controls — move and kick — and "
-            "a physics core that does the rest: every pass, every bounce off the wall, every shot that kisses "
-            "the post and goes in. No player stats, no dice rolls, no fouls, no offside. Win, and you earned it. "
-            "Lose, and you know exactly why.",
+            "Rikogol is arcade football you play online with your friends. Two controls — move and kick — and a "
+            "physics core that does the rest: every pass, every bounce off the wall, every shot that kisses the post "
+            "and goes in. No fouls, no offside, no power-ups. Win, and you’ve earned it. Lose, and you know exactly "
+            "why.",
             "If you grew up on top-down physics football in a browser tab, you already know how to play. "
             "Now it lives on Steam — with lobbies, your friends list and a 24-player pitch.",
         ],
@@ -79,7 +80,7 @@ C = {
                 "score limit, clock, kick strength, password.",
             ],
             "stat": ["24", "people in one match: 22 on the pitch, a Head Coach on each side"],
-            "img": 7,
+            "img": 16,
         },
         {
             "id": "head-coach",
@@ -91,7 +92,7 @@ C = {
                 "can see.",
                 "The other side never receives them: the host filters them out before they leave.",
             ],
-            "img": 2,
+            "img": 15,
         },
         {
             "id": "bots",
@@ -105,7 +106,7 @@ C = {
                 "and a friend who joins takes over a bot’s seat on the spot, even mid-match. Bots only ever play on "
                 "the pitch: they never take the Head Coach seat.",
             ],
-            "img": 5,
+            "img": 14,
         },
         {
             "id": "invites",
@@ -117,7 +118,7 @@ C = {
                 "Up to 24 people in one match — 22 on the pitch, a Head Coach on each side",
                 "Lobby and in-match chat",
             ],
-            "img": 3,
+            "img": 11,
         },
         {
             "id": "atmospheres",
@@ -129,7 +130,7 @@ C = {
                 "Every player on the pitch carries a name and a shirt number, and the scorer’s name lands on the goal "
                 "banner. Atmospheres change only your own screen — nobody can make it rain on a rival.",
             ],
-            "img": 10,
+            "img": 17,
         },
     ],
     "extras_title": "And also",
@@ -142,7 +143,7 @@ C = {
         },
         {
             "icon": "trophy",
-            "title": "65 Steam Achievements",
+            "title": "73 Steam Achievements",
             "text": "Training is open any time: sharpen your shots solo, or take on bots. Steam Cloud keeps your "
                     "settings on every machine.",
         },
@@ -158,23 +159,32 @@ C = {
         "hint": "Select a screenshot to enlarge it.",
     },
     "alts": {
-        1: "Goal! The GOAL! banner names the scorer as confetti falls in front of a packed stand.",
-        2: "Kick-off in an 11v11 match while a Head Coach picks a formation on the Choose Formation board.",
-        3: "The lobby: two full teams of eleven, with host settings for stadium, team size, score and time limits, "
-           "kick strength, Head Coach mode and password.",
-        4: "Bots, each with a BOT tag next to its name, close in on goal in the second half.",
-        5: "A bot scores: the GOAL! banner names it as confetti flies around the net.",
-        6: "A one-on-one duel in the Snow atmosphere.",
-        7: "Both teams lined up for an 11v11 kick-off, with the stands full of red and blue fans.",
-        8: "A 3v3 match around the centre circle in the Day atmosphere.",
-        9: "A daytime match near the halfway line, in front of stands packed with red and blue fans.",
-        10: "A match in the Rain atmosphere, raindrops splashing across the pitch beside a packed stand.",
-        11: "A match in the golden Sunset atmosphere, a player dribbling toward goal.",
-        12: "A Head Coach ping and a passing arrow on the pitch during a crowded match.",
-        13: "The Open Matches browser, listing rooms by stadium, team size, score limit and time.",
-        14: "The 2nd half banner at the restart of an 11v11 match in the rain.",
-        15: "Full time: the result banner announces the winner, with a button back to the lobby.",
-        16: "The main menu, with Training, Online and Settings over a live pitch.",
+        1: "A goal against named bots: the GOAL! banner names the scorer as confetti falls, with the Captain’s "
+           "tactic cards in the corner.",
+        2: "Kick-off: named players from many countries, flags beside their names, line up in their classic numbers.",
+        3: "Two players on one PC, P1 and P2, play on the same team against named bots.",
+        4: "The Head Coach drags a player to a spot and a ring asks “What to do there?”: Hold there, Ask for it, "
+           "Shoot on receive, Pass on receive, Close down, Mark nearest and more.",
+        5: "The Tactics Board in a Career match: mentality, attack direction, build-up, pressing and the 4 tactic "
+           "cards.",
+        6: "The Career club screen: the next match, the season objective and the Board’s confidence.",
+        7: "The Career league table for Division 4: eight clubs, with the week’s results beside it.",
+        8: "A player card: 7 attributes and an OVR.",
+        9: "The Head Coach League: 10 opponents, each with their own head coach, style and IQ.",
+        10: "Player Build: Speed, Agility, Shot and Power, each from 1 to 5 and always adding up to 12, with presets "
+            "such as Speedy Winger and The Wall.",
+        11: "Goal! The GOAL! banner names the scorer as confetti falls in front of a packed stand.",
+        12: "P1 and P2 attack together on one PC against bots.",
+        13: "Bots, each with a BOT tag next to its name, close in on goal in the second half.",
+        14: "A bot scores: the GOAL! banner names it as confetti flies around the net.",
+        15: "A Head Coach ping and a passing arrow on the pitch during a crowded match.",
+        16: "Both teams lined up for an 11v11 kick-off, with the stands full of red and blue fans.",
+        17: "A match in the Rain atmosphere, raindrops splashing across the pitch beside a packed stand.",
+        18: "A one-on-one duel in the Snow atmosphere.",
+        19: "A daytime match near the halfway line, in front of stands packed with red and blue fans.",
+        20: "A 3v3 match around the centre circle in the Day atmosphere.",
+        21: "A match in the golden Sunset atmosphere, a player dribbling toward goal.",
+        22: "The 2nd half banner at the restart of an 11v11 match in the rain.",
     },
     "community": {
         "kicker": "Community",
@@ -186,7 +196,7 @@ C = {
     },
     "finale": {
         "title": "See you on the pitch",
-        "text": "Rikogol is in Early Access on Steam for Windows and macOS.",
+        "text": "Rikogol 1.0 is out now on Steam for Windows and macOS.",
         "dev": "Rikogol is made by {dev}, an independent developer from Turkey.",
     },
 }
@@ -194,8 +204,8 @@ C = {
 P = {
     "path": "/press/",
     "title": "Rikogol press kit — facts, news, logos and screenshots",
-    "description": "Rikogol press kit: fact sheet, v1.8 Quick Match Update news, logos, key art, screenshots and "
-                   "trailer for the arcade physics football game in Early Access on Steam.",
+    "description": "Rikogol press kit: fact sheet, 1.0 release news, logos, key art, screenshots and trailer for the "
+                   "arcade physics football game, out now on Steam.",
     "nav": ["Game", "Facts", "News", "Downloads", "Contact"],
     "h1": "Press kit",
     "intro": "Everything you need to write about Rikogol: facts, description, the latest news, logos, key art, "
@@ -207,30 +217,37 @@ P = {
         ("Developer", "Deniz Durusoy"),
         ("Publisher", "Deniz Durusoy"),
         ("Based in", "Turkey"),
-        ("Release date", "September 14, 2026 (Early Access)"),
-        ("Status", "Early Access"),
-        ("Current version", "v1.8.0, the Quick Match Update"),
+        ("Release date", "December 7, 2026 (1.0); Early Access began on September 14, 2026"),
+        ("Status", "Released (1.0)"),
+        ("Current version", "v1.0.0, the Full Release"),
+        ("Price", "US$14.99"),
         ("Platforms", "Windows, macOS (Steam)"),
         ("Players", "1v1 to 11v11 online, up to 24 people per match; Versus Bots works offline, also with two "
                     "players on one PC (couch co-op); full controller support"),
         ("Languages", "English, Turkish, German, Russian, Portuguese (Brazil), Spanish (Latin America), French, "
                       "Simplified Chinese"),
-        ("Achievements", "65 Steam Achievements"),
+        ("Achievements", "73 Steam Achievements"),
         ("Steam", "{store}"),
         ("Website", "https://rikogol.com"),
         ("Press contact", "{email}"),
     ],
     "desc_title": "Description",
-    "desc_short": "Arcade football with real physics, online with your friends. From 1v1 duels to 11v11 derbies with "
-                  "a Head Coach on each side. Two controls, zero stats, no fouls, no offside — just skill. Invite "
-                  "through Steam and you are on the pitch in seconds. Friends offline? Take on bots at three levels.",
+    "desc_short": "Arcade football with real physics, online with your friends: from 1v1 duels to 11v11 derbies "
+                  "through Steam lobbies. Two controls, no fouls, no offside. Take a club to the top in an offline "
+                  "Career, give orders in real time as Head Coach, or take on bots with a friend on one PC.",
     "desc_long": [
-        "Rikogol is arcade football you play online with your friends. Two controls — move and kick — and a "
-        "physics core that does the rest: every pass, every bounce off the wall, every shot that kisses the post "
-        "and goes in. There are no player stats, no dice rolls, no fouls and no offside.",
+        "Rikogol is arcade football you play online with your friends. Two controls — move and kick — and a physics "
+        "core that does the rest: every pass, every bounce off the wall, every shot that kisses the post and goes "
+        "in. There are no fouls, no offside and no power-ups.",
         "Matches run from one-on-one duels on a tiny pitch to 11v11 derbies in a packed stadium, with up to 24 "
         "people in one match. Rikogol’s own twist is the Head Coach: one player per team can leave the pitch, "
         "switch the formation mid-match and guide the team with pings and arrows that only their own side can see.",
+        "Version 1.0 adds Career, an offline mode: 4 divisions of 8 clubs, starting at the bottom, where every match "
+        "is a real 5v5 Rikogol match with the player’s own squad, coached from the touchline, played in person or "
+        "taken as a quick result. The Head Coach now gives individual players orders in real time and sets the "
+        "team’s tactics on the Tactics Board; the bots are 286 named players from 56 countries, each playing their "
+        "position in a classic number; optional player builds set Speed, Agility, Shot and Power; and the Head Coach "
+        "League comes with 3 Steam leaderboards.",
         "Friends join straight from the Steam friends list, and matches run over Steam’s relay network with no "
         "port forwarding and no extra account. With no full lobby, Training › Versus Bots offers a real match "
         "against Easy, Medium or Hard bots, even offline.",
@@ -239,17 +256,46 @@ P = {
     "features": [
         "Arcade physics football with two controls: move and kick",
         "1v1 duels to 11v11 derbies, up to 24 people in one match",
-        "Head Coach role: formations, pings and arrows only your own team can see",
+        "Career: an offline mode with 4 divisions of 8 clubs, a cup, transfers and a board to answer to",
+        "Head Coach: real-time orders, a Tactics Board, and pings and arrows only your own team can see",
+        "286 named players from 56 countries, each with 7 attributes and a classic number",
+        "Optional player builds and the Head Coach League with 3 Steam leaderboards",
         "Bots at three levels, offline in Training and as seat-fillers in online rooms",
         "Steam invites, match browser, lobby and in-match chat over Steam Relay",
         "Five atmospheres, four stadiums and stands that fill up with more players",
         "Colour-blind team palettes, high-contrast mode, rebindable controls",
-        "65 Steam Achievements, Steam Cloud, 8 languages",
+        "73 Steam Achievements, Steam Cloud, 8 languages",
     ],
     "news_title": "Latest news",
     "news_read": "Read the full update notes on Steam",
     # newest first; the ISO date, Steam link and element id of each key are in NEWS (tools/build.py)
     "news": [
+        {
+            "key": "v100",
+            "date": "December 7, 2026",
+            "headline": "Rikogol 1.0 is out: Career, Head Coach 2.0 and 286 named players",
+            "standfirst": "1.0 is here: an offline Career with a cup, transfers and a board to answer to; real-time "
+                          "orders as Head Coach; 286 named players in proper positions; and the Head Coach League.",
+            "paras": [
+                "Career is a new offline mode in the main menu: 4 divisions of 8 clubs, where the player picks a "
+                "club in Division 4 and takes it to the top. Each season the top 2 go up and the bottom 2 go down, a "
+                "cup for all 32 clubs runs between the league weeks, and every match is a real 5v5 Rikogol match "
+                "with the player’s own squad, to coach from the touchline, play in person or settle with a quick "
+                "result. Around the matches come ticket income, a season sponsor, wages, transfers and upgrades for "
+                "the stadium and the training ground, and a Board that sets a season objective and sacks the manager "
+                "if its confidence runs out.",
+                "As Head Coach, players now direct the match while it is being played: drag one of the team’s "
+                "players to a spot and a ring asks what to do there, from Hold there to Mark nearest, while the "
+                "Tactics Board sets the team’s mentality, attack direction, build-up and pressing. The bots are now "
+                "286 named players from 56 countries, each with 7 attributes and an OVR, playing their positions in "
+                "their classic numbers. In Player Build, Speed, Agility, Shot and Power always add up to 12, and the "
+                "default 3-3-3-3 plays exactly like Rikogol always has; in the Head Coach League, a team exactly as "
+                "strong as each of its 10 opponents climbs 3 Steam leaderboards.",
+                "Rikogol has now left Early Access, and the promise on its store page has been kept: “Anyone who "
+                "buys during Early Access gets the full version at no extra cost.” Online, players on 1.0 can’t join "
+                "rooms with players on earlier versions; Steam normally updates the game automatically.",
+            ],
+        },
         {
             "key": "v180",
             "date": "October 8, 2026",
@@ -372,15 +418,16 @@ P = {
         "keyart": "Key art without logo",
     },
     "screens_title": "Screenshots",
-    "screens_note": "16 screenshots, 1920×1080 JPG. Select one to open it at full size.",
+    "screens_note": "22 screenshots, 1920×1080 JPG. Select one to open it at full size.",
     "trailer_title": "Trailer",
-    "trailer_text": "Gameplay trailer, 0:50, English version.",
+    "trailer_text": "1.0 trailer, 0:36, English version.",
     "trailer_mp4": "Download MP4 (1280×720, {size})",
     "trailer_steam": "Watch on the Steam page",
     "dev_title": "About the developer",
     "dev_text": [
-        "Rikogol is a one-person project: it is developed and published by Deniz Durusoy, an independent developer based in Turkey. "
-        "The game launched in Early Access on Steam on September 14, 2026, and has been updated regularly since.",
+        "Rikogol is a one-person project: it is developed and published by Deniz Durusoy, an independent developer "
+        "based in Turkey. The game launched in Early Access on Steam on September 14, 2026, and left Early Access "
+        "with version 1.0 on December 7, 2026.",
     ],
     "dev_link": "Developer page on Steam",
     "contact_title": "Contact",
